@@ -1,1 +1,34 @@
-{"data":"IyBJTiBHTE9CRSBFUlAg4oCUIENsYXVkZSBQcm9qZWN0IFJ1bGVzCgojIyDwn5qAIEF1dG8tRGVwbG95IFJ1bGUgKEFMV0FZUyBBUFBMWSkKCioq4LiX4Li44LiB4LiE4Lij4Lix4LmJ4LiH4LiX4Li14LmI4LmB4LiB4LmJ4LmE4LiC4LmE4Lif4Lil4LmM4LmD4Lir4LmJIGRlcGxveSDguILguLbguYnguJkgVmVyY2VsIHByb2R1Y3Rpb24g4Lit4Lix4LiV4LmC4LiZ4Lih4Lix4LiV4Li04LmA4Liq4Lih4LitKioKCiMjIyDguILguLHguYnguJnguJXguK3guJnguKvguKXguLHguIfguYHguIHguYnguYTguILguJfguLjguIHguITguKPguLHguYnguIc6CjEuIOC5geC4geC5ieC5hOC4giBgaW5nbG9iZV9lcnBfdjQuaHRtbGAKMi4gU3luYyDguYTguJvguKLguLHguIcgYGluZGV4Lmh0bWxgOgogICBgYGBwb3dlcnNoZWxsCiAgIENvcHktSXRlbSBpbmdsb2JlX2VycF92NC5odG1sIGluZGV4Lmh0bWwgLUZvcmNlCiAgIGBgYAozLiBEZXBsb3kg4LiC4Li24LmJ4LiZIFZlcmNlbCBwcm9kdWN0aW9uOgogICBgYGBwb3dlcnNoZWxsCiAgIGNkICJDOlxVc2Vyc1xBZG1pblxEZXNrdG9wXElHTCBFUlAgUHJvamVjdCAyMDI2IgogICB2ZXJjZWwgLS15ZXMgLS1wcm9kCiAgIGBgYAoKIyMjIFByb2R1Y3Rpb24gVVJMOgotICoqaHR0cHM6Ly9pbmdsb2JlLWVycC0yMDI2LnZlcmNlbC5hcHAqKgoKLS0tCgojIyDwn5OBIFByb2plY3QgSW5mbwoKLSAqKk1haW4gZmlsZToqKiBgaW5nbG9iZV9lcnBfdjQuaHRtbGAg4oCUIFNpbmdsZS1maWxlIFBXQSAoSFRNTC9DU1MvSlMpCi0gKipTZXJ2ZWQgZmlsZToqKiBgaW5kZXguaHRtbGAg4oCUIE11c3QgYWx3YXlzIGJlIGEgY29weSBvZiB2NAotICoqTG9jYWwgc2VydmVyOioqIGBucHggaHR0cC1zZXJ2ZXIgLiAtcCA3Nzg4IC0tY29ycyAtYy0xYAoKIyMg8J+OqCBCcmFuZCBDb2xvcnMKLSBOYXZ5OiBgIzAxNDI4RGAKLSBTa3kgQmx1ZTogYCM0MUIwRkZgCi0gT3JhbmdlOiBgI0YyNzEyMWAKLSBEYXJrIEJHOiBgIzAxMGUxZmAK"}
+# IN GLOBE ERP — Claude Project Rules
+
+## 🚀 Auto-Deploy Rule (ALWAYS APPLY)
+
+**ทุกครั้งที่แก้ไขไฟล์ให้ deploy ขึ้น Vercel production อัตโนมัติเสมอ**
+
+### ขั้นตอนหลังแก้ไขทุกครั้ง:
+1. แก้ไข `inglobe_erp_v4.html`
+2. Sync ไปยัง `index.html`:
+   ```powershell
+   Copy-Item inglobe_erp_v4.html index.html -Force
+   ```
+3. Deploy ขึ้น Vercel production:
+   ```powershell
+   cd "C:\Users\Admin\Desktop\IGL ERP Project 2026"
+   vercel --yes --prod
+   ```
+
+### Production URL:
+- **https://inglobe-erp-2026.vercel.app**
+
+---
+
+## 📁 Project Info
+
+- **Main file:** `inglobe_erp_v4.html` — Single-file PWA (HTML/CSS/JS)
+- **Served file:** `index.html` — Must always be a copy of v4
+- **Local server:** `npx http-server . -p 7788 --cors -c-1`
+
+## 🎨 Brand Colors
+- Navy: `#01428D`
+- Sky Blue: `#41B0FF`
+- Orange: `#F27121`
+- Dark BG: `#010e1f`

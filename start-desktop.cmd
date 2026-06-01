@@ -1,1 +1,3 @@
-{"data":"QGVjaG8gb2ZmCmNkIC9kICJDOlxVc2Vyc1xBZG1pblxEZXNrdG9wXElHTCBFUlAgRGVza3RvcCAyMDI2XGFwcCIKbnBtIHJ1biBkZXYgLS0gLS1wb3J0IDM0NTYK"}
+@echo off
+cd /d "C:\Users\Admin\Desktop\IGL ERP Desktop 2026\app"
+npm run dev -- --port 3456

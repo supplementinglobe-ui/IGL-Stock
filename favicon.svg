@@ -1,1 +1,21 @@
-{"data":"PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgogIDx0aXRsZT5JTiBHTE9CRSBmYXZpY29uPC90aXRsZT4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmx1ZSIgeDE9IjQ0IiB5MT0iMzYiIHgyPSIyMTgiIHkyPSIyMjYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMUQ4NEZGIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iIzRGQjVGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwRTVGRDYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9Im9yYW5nZSIgeDE9IjE3OCIgeTE9IjQ2IiB4Mj0iMTAyIiB5Mj0iMjE4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGQzUyRSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTIiIHN0b3AtY29sb3I9IiNGOEEyM0EiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRjM2RjIwIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgogICAgPHBhdGggZD0iTTUyIDgyQTEwNCAxMDQgMCAxIDAgMTk3IDUzIiBzdHJva2U9InVybCgjYmx1ZSkiIHN0cm9rZS13aWR0aD0iMjQiLz4KICAgIDxwYXRoIGQ9Ik0zMyAxMjJBMTI2IDEyNiAwIDEgMSAyMTYgMjA5IiBzdHJva2U9InVybCgjYmx1ZSkiIHN0cm9rZS13aWR0aD0iMTQiIG9wYWNpdHk9Ii45OCIvPgogICAgPHBhdGggZD0iTTE3MSA1NkE4MCA4MCAwIDEgMCAxMjYgMjEyIiBzdHJva2U9InVybCgjb3JhbmdlKSIgc3Ryb2tlLXdpZHRoPSIxOSIvPgogICAgPHBhdGggZD0iTTE0OCA1NEE5NSA5NSAwIDAgMCA5MSA3OCIgc3Ryb2tlPSJ1cmwoI29yYW5nZSkiIHN0cm9rZS13aWR0aD0iMTAiIG9wYWNpdHk9Ii45NiIvPgogIDwvZz4KPC9zdmc+Cg=="}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title">
+  <title>IN GLOBE favicon</title>
+  <defs>
+    <linearGradient id="blue" x1="44" y1="36" x2="218" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1D84FF"/>
+      <stop offset="0.45" stop-color="#4FB5FF"/>
+      <stop offset="1" stop-color="#0E5FD6"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="178" y1="46" x2="102" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFC52E"/>
+      <stop offset="0.52" stop-color="#F8A23A"/>
+      <stop offset="1" stop-color="#F36F20"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 82A104 104 0 1 0 197 53" stroke="url(#blue)" stroke-width="24"/>
+    <path d="M33 122A126 126 0 1 1 216 209" stroke="url(#blue)" stroke-width="14" opacity=".98"/>
+    <path d="M171 56A80 80 0 1 0 126 212" stroke="url(#orange)" stroke-width="19"/>
+    <path d="M148 54A95 95 0 0 0 91 78" stroke="url(#orange)" stroke-width="10" opacity=".96"/>
+  </g>
+</svg>

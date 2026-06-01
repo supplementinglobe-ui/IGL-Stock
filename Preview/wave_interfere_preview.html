@@ -1,1 +1,386 @@
-{"data":"PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9InRoIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KPHRpdGxlPldhdmUgSW50ZXJmZXJlbmNlIFByZXZpZXcg4oCUIElOIEdMT0JFPC90aXRsZT4KPHN0eWxlPgoqe2JveC1zaXppbmc6Ym9yZGVyLWJveDttYXJnaW46MDtwYWRkaW5nOjB9CmJvZHl7YmFja2dyb3VuZDojMDUwODBmO2ZvbnQtZmFtaWx5OidTZWdvZSBVSScsc2Fucy1zZXJpZjtwYWRkaW5nOjIwcHh9Cmgxe2NvbG9yOiNmZmY7dGV4dC1hbGlnbjpjZW50ZXI7Zm9udC1zaXplOjE4cHg7bWFyZ2luLWJvdHRvbTo0cHh9CnAuc3Vie2NvbG9yOiM0MUIwRkY7dGV4dC1hbGlnbjpjZW50ZXI7Zm9udC1zaXplOjExcHg7bWFyZ2luLWJvdHRvbToyMHB4fQpjYW52YXN7ZGlzcGxheTpibG9jazt3aWR0aDoxMDAlO2hlaWdodDoxMDAlO3Bvc2l0aW9uOmFic29sdXRlO2luc2V0OjB9Ci5zY2VuZXtwb3NpdGlvbjpyZWxhdGl2ZTtib3JkZXItcmFkaXVzOjE2cHg7b3ZlcmZsb3c6aGlkZGVuO21hcmdpbi1ib3R0b206MThweDtib3JkZXI6MnB4IHNvbGlkICMxZTJkNDR9Ci5zY2VuZSBjYW52YXN7d2lkdGg6MTAwJSFpbXBvcnRhbnQ7aGVpZ2h0OjEwMCUhaW1wb3J0YW50fQoubGFiZWx7cG9zaXRpb246YWJzb2x1dGU7Ym90dG9tOjA7bGVmdDowO3JpZ2h0OjA7YmFja2dyb3VuZDpyZ2JhKDAsMCwwLC42NSk7cGFkZGluZzoxMHB4IDE0cHg7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2FsaWduLWl0ZW1zOmNlbnRlcn0KLmxuYW1le2NvbG9yOiNmZmY7Zm9udC1zaXplOjEzcHg7Zm9udC13ZWlnaHQ6ODAwfQoubGRlc2N7Y29sb3I6Izg4OTlhYTtmb250LXNpemU6MTBweDttYXJnaW4tdG9wOjJweH0KLmx0YWd7ZGlzcGxheTppbmxpbmUtYmxvY2s7YmFja2dyb3VuZDpyZ2JhKDY1LDE3NiwyNTUsLjE1KTtjb2xvcjojNDFCMEZGO2ZvbnQtc2l6ZTo5cHg7Zm9udC13ZWlnaHQ6ODAwO3BhZGRpbmc6MnB4IDdweDtib3JkZXItcmFkaXVzOjEwcHg7bWFyZ2luLXJpZ2h0OjNweH0KLm1vY2t7cG9zaXRpb246YWJzb2x1dGU7aW5zZXQ6MDtkaXNwbGF5OmZsZXg7ZmxleC1kaXJlY3Rpb246Y29sdW1uO2FsaWduLWl0ZW1zOmNlbnRlcjtqdXN0aWZ5LWNvbnRlbnQ6Y2VudGVyO3BvaW50ZXItZXZlbnRzOm5vbmV9Ci5tbG9nb3tjb2xvcjojZmZmO2ZvbnQtc2l6ZToxM3B4O2ZvbnQtd2VpZ2h0OjgwMDtsZXR0ZXItc3BhY2luZzoycHg7dGV4dC1zaGFkb3c6MCAycHggMTBweCByZ2JhKDAsMCwwLC44KTttYXJnaW4tYm90dG9tOjEwcHh9Ci5tY2FyZHtiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsLjkzKTtib3JkZXItcmFkaXVzOjEwcHg7cGFkZGluZzoxMHB4IDE2cHg7d2lkdGg6MTUwcHg7dGV4dC1hbGlnbjpjZW50ZXJ9Ci5tdGl0bGV7Zm9udC1zaXplOjEwcHg7Zm9udC13ZWlnaHQ6ODAwO2NvbG9yOiMwMTQyOEQ7bWFyZ2luLWJvdHRvbTo3cHh9Ci5tZmllbGR7YmFja2dyb3VuZDojZjBmNGZhO2JvcmRlcjoxcHggc29saWQgI2RkZTRlZjtib3JkZXItcmFkaXVzOjVweDtoZWlnaHQ6MThweDttYXJnaW4tYm90dG9tOjRweH0KLm1idG57YmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoMTM1ZGVnLCMwMTQyOEQsIzAyNTZCOCk7Ym9yZGVyLXJhZGl1czo1cHg7aGVpZ2h0OjIwcHg7bWFyZ2luLXRvcDozcHh9Ci5iYWRnZXtiYWNrZ3JvdW5kOiMwMTQyOEQ7Y29sb3I6I2ZmZjtmb250LXNpemU6MTBweDtmb250LXdlaWdodDo4MDA7cGFkZGluZzoycHggOXB4O2JvcmRlci1yYWRpdXM6MjBweH0KPC9zdHlsZT4KPC9oZWFkPgo8Ym9keT4KPGgxPvCfjIog4LiE4Lil4Li34LmI4LiZ4LiC4LiZ4Liy4LiU4LmA4LiX4LmI4Liy4LiB4Lix4LiZIOC5geC4l+C4o+C4geC4quC4reC4lOC4quC4peC4seC4muC4geC4seC4mTwvaDE+CjxwIGNsYXNzPSJzdWIiPuC5geC4leC5iOC4peC4sOC5geC4muC4muC5g+C4iuC5iSB0ZWNobmlxdWUg4LiV4LmI4Liy4LiH4LiB4Lix4LiZIOKAlCDguYDguKXguLfguK3guIHguYHguJrguJrguJfguLXguYjguIrguK3guJrguYHguKXguYnguKfguYHguIjguYnguIfguKvguKHguLLguKLguYDguKXguII8L3A+Cgo8IS0tIFNjZW5lIEEgLS0+CjxkaXYgY2xhc3M9InNjZW5lIiBzdHlsZT0iaGVpZ2h0OjI0MHB4IiBpZD0ic0EiPgogIDxjYW52YXMgaWQ9ImNBIj48L2NhbnZhcz4KICA8ZGl2IGNsYXNzPSJtb2NrIj48ZGl2IGNsYXNzPSJtbG9nbyI+SU4gR0ziiplCRSDCtyBMQUJPUkFUT1JZPC9kaXY+PGRpdiBjbGFzcz0ibWNhcmQiPjxkaXYgY2xhc3M9Im10aXRsZSI+Uk0gU3RvY2sgU3lzdGVtPC9kaXY+PGRpdiBjbGFzcz0ibWZpZWxkIj48L2Rpdj48ZGl2IGNsYXNzPSJtZmllbGQiPjwvZGl2PjxkaXYgY2xhc3M9Im1idG4iPjwvZGl2PjwvZGl2PjwvZGl2PgogIDxkaXYgY2xhc3M9ImxhYmVsIj48ZGl2PjxzcGFuIGNsYXNzPSJiYWRnZSI+4LmB4Lia4Lia4LiX4Li14LmIIDE8L3NwYW4+PGRpdiBjbGFzcz0ibG5hbWUiPkNyb3NzaW5nIExheWVyczwvZGl2PjxkaXYgY2xhc3M9ImxkZXNjIj7guITguKXguLfguYjguJnguYDguJfguYjguLLguIHguLHguJnguKfguLTguYjguIfguKrguKfguJkg4LiV4Lix4LiU4LiB4Lix4LiZ4Liq4Lij4LmJ4Liy4LiHIFgtcGF0dGVybiDguKrguKXguLHguJrguKrguLUgTmF2eeKGlEJsdWU8L2Rpdj48c3BhbiBjbGFzcz0ibHRhZyI+U3ltbWV0cmljPC9zcGFuPjxzcGFuIGNsYXNzPSJsdGFnIj5DbGVhbiBDcm9zczwvc3Bhbj48L2Rpdj48L2Rpdj4KPC9kaXY+Cgo8IS0tIFNjZW5lIEIgLS0+CjxkaXYgY2xhc3M9InNjZW5lIiBzdHlsZT0iaGVpZ2h0OjI0MHB4IiBpZD0ic0IiPgogIDxjYW52YXMgaWQ9ImNCIj48L2NhbnZhcz4KICA8ZGl2IGNsYXNzPSJtb2NrIj48ZGl2IGNsYXNzPSJtbG9nbyI+SU4gR0ziiplCRSDCtyBMQUJPUkFUT1JZPC9kaXY+PGRpdiBjbGFzcz0ibWNhcmQiPjxkaXYgY2xhc3M9Im10aXRsZSI+Uk0gU3RvY2sgU3lzdGVtPC9kaXY+PGRpdiBjbGFzcz0ibWZpZWxkIj48L2Rpdj48ZGl2IGNsYXNzPSJtZmllbGQiPjwvZGl2PjxkaXYgY2xhc3M9Im1idG4iPjwvZGl2PjwvZGl2PjwvZGl2PgogIDxkaXYgY2xhc3M9ImxhYmVsIj48ZGl2PjxzcGFuIGNsYXNzPSJiYWRnZSI+4LmB4Lia4Lia4LiX4Li14LmIIDI8L3NwYW4+PGRpdiBjbGFzcz0ibG5hbWUiPldlYXZlIFJpYmJvbnM8L2Rpdj48ZGl2IGNsYXNzPSJsZGVzYyI+4LiE4Lil4Li34LmI4LiZ4LmA4LiX4LmI4Liy4LiB4Lix4LiZ4LmA4Lib4LmH4LiZ4Lij4Li04Lia4Lia4Li04LmJ4LiZ4LmC4Lib4Lij4LmI4LiH4LmB4Liq4LiHIOC5geC4l+C4o+C4geC4quC4reC4lOC5gOC4q+C4oeC4t+C4reC4meC4quC4suC4meC4geC4seC4mTwvZGl2PjxzcGFuIGNsYXNzPSJsdGFnIj5UcmFuc2x1Y2VudDwvc3Bhbj48c3BhbiBjbGFzcz0ibHRhZyI+UmliYm9uPC9zcGFuPjwvZGl2PjwvZGl2Pgo8L2Rpdj4KCjwhLS0gU2NlbmUgQyAtLT4KPGRpdiBjbGFzcz0ic2NlbmUiIHN0eWxlPSJoZWlnaHQ6MjQwcHgiIGlkPSJzQyI+CiAgPGNhbnZhcyBpZD0iY0MiPjwvY2FudmFzPgogIDxkaXYgY2xhc3M9Im1vY2siPjxkaXYgY2xhc3M9Im1sb2dvIj5JTiBHTOKKmUJFIMK3IExBQk9SQVRPUlk8L2Rpdj48ZGl2IGNsYXNzPSJtY2FyZCI+PGRpdiBjbGFzcz0ibXRpdGxlIj5STSBTdG9jayBTeXN0ZW08L2Rpdj48ZGl2IGNsYXNzPSJtZmllbGQiPjwvZGl2PjxkaXYgY2xhc3M9Im1maWVsZCI+PC9kaXY+PGRpdiBjbGFzcz0ibWJ0biI+PC9kaXY+PC9kaXY+PC9kaXY+CiAgPGRpdiBjbGFzcz0ibGFiZWwiPjxkaXY+PHNwYW4gY2xhc3M9ImJhZGdlIj7guYHguJrguJrguJfguLXguYggMzwvc3Bhbj48ZGl2IGNsYXNzPSJsbmFtZSI+UGhhc2UgRGFuY2U8L2Rpdj48ZGl2IGNsYXNzPSJsZGVzYyI+4LiE4Lil4Li34LmI4LiZ4LmA4LiX4LmI4Liy4LiB4Lix4LiZIHBoYXNlIOC4leC5iOC4suC4h+C4geC4seC4mSDguYTguKvguKXguKrguKXguLHguJrguILguLbguYnguJnguKXguIfguJ7guKPguYnguK3guKHguIHguLHguJkg4LmA4Lir4Lih4Li34Lit4LiZ4LmA4LiV4LmJ4LiZPC9kaXY+PHNwYW4gY2xhc3M9Imx0YWciPlBoYXNlIFNoaWZ0PC9zcGFuPjxzcGFuIGNsYXNzPSJsdGFnIj5SaHl0aG1pYzwvc3Bhbj48L2Rpdj48L2Rpdj4KPC9kaXY+Cgo8IS0tIFNjZW5lIEQgLS0+CjxkaXYgY2xhc3M9InNjZW5lIiBzdHlsZT0iaGVpZ2h0OjI0MHB4IiBpZD0ic0QiPgogIDxjYW52YXMgaWQ9ImNEIj48L2NhbnZhcz4KICA8ZGl2IGNsYXNzPSJtb2NrIj48ZGl2IGNsYXNzPSJtbG9nbyI+SU4gR0ziiplCRSDCtyBMQUJPUkFUT1JZPC9kaXY+PGRpdiBjbGFzcz0ibWNhcmQiPjxkaXYgY2xhc3M9Im10aXRsZSI+Uk0gU3RvY2sgU3lzdGVtPC9kaXY+PGRpdiBjbGFzcz0ibWZpZWxkIj48L2Rpdj48ZGl2IGNsYXNzPSJtZmllbGQiPjwvZGl2PjxkaXYgY2xhc3M9Im1idG4iPjwvZGl2PjwvZGl2PjwvZGl2PgogIDxkaXYgY2xhc3M9ImxhYmVsIj48ZGl2PjxzcGFuIGNsYXNzPSJiYWRnZSI+4LmB4Lia4Lia4LiX4Li14LmIIDQ8L3NwYW4+PGRpdiBjbGFzcz0ibG5hbWUiPkRlZXAgSW50ZXJmZXJlbmNlPC9kaXY+PGRpdiBjbGFzcz0ibGRlc2MiPuC4hOC4peC4t+C5iOC4meC4quC4p+C4meC4l+C4suC4hyDguKrguKPguYnguLLguIcgaW50ZXJmZXJlbmNlIG5vZGUg4LiI4Li44LiU4Liq4Lin4LmI4Liy4LiH4LiV4Lij4LiH4LiX4Li14LmI4LiV4Lix4LiU4LiB4Lix4LiZPC9kaXY+PHNwYW4gY2xhc3M9Imx0YWciPk5vZGUgR2xvdzwvc3Bhbj48c3BhbiBjbGFzcz0ibHRhZyI+RGFyayBEZWVwPC9zcGFuPjwvZGl2PjwvZGl2Pgo8L2Rpdj4KCjxzY3JpcHQ+CnZhciBkcHIgPSB3aW5kb3cuZGV2aWNlUGl4ZWxSYXRpb3x8MTsKCi8qIOKUgOKUgCBoZWxwZXI6IHNldHVwIGNhbnZhcyDilIDilIAgKi8KZnVuY3Rpb24gc2V0dXAoaWQsIHNjZW5lSWQpewogIHZhciBjdiA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGlkKTsKICB2YXIgc2MgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZChzY2VuZUlkKTsKICBmdW5jdGlvbiByZXNpemUoKXsKICAgIGN2LndpZHRoICA9IHNjLm9mZnNldFdpZHRoICAqIGRwcjsKICAgIGN2LmhlaWdodCA9IHNjLm9mZnNldEhlaWdodCAqIGRwcjsKICB9CiAgcmVzaXplKCk7CiAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ3Jlc2l6ZScsIHJlc2l6ZSk7CiAgcmV0dXJuIHtjdjpjdiwgY3R4OmN2LmdldENvbnRleHQoJzJkJyksIGdldCBXKCl7cmV0dXJuIGN2LndpZHRoO30sIGdldCBIKCl7cmV0dXJuIGN2LmhlaWdodDt9fTsKfQoKLyog4pSA4pSAIGJlemllciB3YXZlIHB0cyDilIDilIAgKi8KZnVuY3Rpb24gd2F2ZVB0cyhXLCBILCBiYXNlWSwgYW1wLCBmcmVxLCBzcGQsIHBoLCBkaXIsIHQsIHN0ZXApewogIHZhciBmID0gZnJlcSAqIGRpciwgcHRzID0gW107CiAgdmFyIG4gPSBNYXRoLmNlaWwoVy9zdGVwKSsyOwogIGZvcih2YXIgaT0wO2k8bjtpKyspewogICAgdmFyIHggPSBpKnN0ZXA7CiAgICB2YXIgeSA9IGJhc2VZCiAgICAgICsgTWF0aC5zaW4oeCpmICsgdCpzcGQgKyBwaCkqYW1wCiAgICAgICsgTWF0aC5zaW4oeCpmKjIgKyB0KnNwZCoxLjUgKyBwaCouNykqYW1wKi4yOAogICAgICArIE1hdGguY29zKHgqZiouNSAtIHQqc3BkKi42ICsgcGgqMS40KSphbXAqLjE0OwogICAgcHRzLnB1c2goe3g6eCx5Onl9KTsKICB9CiAgcmV0dXJuIHB0czsKfQoKZnVuY3Rpb24gZHJhd1Ntb290aChjdHgsIHB0cywgVywgSCwgZmlsbFN0eWxlLCBzdHJva2VTdHlsZSwgbHcpewogIGN0eC5iZWdpblBhdGgoKTsKICBjdHgubW92ZVRvKDAsSCk7IGN0eC5saW5lVG8ocHRzWzBdLngscHRzWzBdLnkpOwogIGZvcih2YXIgaT0wO2k8cHRzLmxlbmd0aC0xO2krKyl7CiAgICB2YXIgbXg9KHB0c1tpXS54K3B0c1tpKzFdLngpLzIsIG15PShwdHNbaV0ueStwdHNbaSsxXS55KS8yOwogICAgY3R4LnF1YWRyYXRpY0N1cnZlVG8ocHRzW2ldLngscHRzW2ldLnksbXgsbXkpOwogIH0KICBjdHgubGluZVRvKFcsSCk7IGN0eC5jbG9zZVBhdGgoKTsKICBpZihmaWxsU3R5bGUpe2N0eC5maWxsU3R5bGU9ZmlsbFN0eWxlO2N0eC5maWxsKCk7fQogIGlmKHN0cm9rZVN0eWxlKXsKICAgIGN0eC5iZWdpblBhdGgoKTsgY3R4Lm1vdmVUbyhwdHNbMF0ueCxwdHNbMF0ueSk7CiAgICBmb3IodmFyIGk9MDtpPHB0cy5sZW5ndGgtMTtpKyspewogICAgICB2YXIgbXg9KHB0c1tpXS54K3B0c1tpKzFdLngpLzIsIG15PShwdHNbaV0ueStwdHNbaSsxXS55KS8yOwogICAgICBjdHgucXVhZHJhdGljQ3VydmVUbyhwdHNbaV0ueCxwdHNbaV0ueSxteCxteSk7CiAgICB9CiAgICBjdHguc3Ryb2tlU3R5bGU9c3Ryb2tlU3R5bGU7IGN0eC5saW5lV2lkdGg9bHd8fDEuNTsgY3R4LnN0cm9rZSgpOwogIH0KfQoKLyog4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQCiAgIEEg4oCUIENST1NTSU5HIExBWUVSUwogICBFcXVhbC1hbXBsaXR1ZGUgd2F2ZXMgZ29pbmcgb3Bwb3NpdGUgZGlyZWN0aW9ucywKICAgZWFjaCBmaWxscyBmcm9tIGl0cyBzdXJmYWNlIGRvd24uIFdoZXJlIHRoZXkgY3Jvc3MKICAgdGhlIGJsZW5kIGNyZWF0ZXMgYnJpZ2h0IG5vZGVzLgrilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgKi8KKGZ1bmN0aW9uKCl7CiAgdmFyIHM9c2V0dXAoJ2NBJywnc0EnKSwgdD0wOwogIC8vIDYgcGFpcnM6IGVhY2ggcGFpciA9ICjihpIgd2F2ZSwg4oaQIHdhdmUpIGF0IHNhbWUgWSwgc2FtZSBhbXAKICB2YXIgUEFJUlM9WwogICAge3k6Ljg4LGFtcDouMDQwLGZyZXE6LjAwOCxzcGQ6LjI4LCAgckw6WzEsMTQsNDhdLCAgclI6WzIsNTgsMTMwXX0sCiAgICB7eTouNzYsYW1wOi4wNDAsZnJlcTouMDA5LHNwZDouMzYsICByTDpbMSwyNCw3Ml0sICByUjpbNCw4MCwxNjBdfSwKICAgIHt5Oi42MyxhbXA6LjA0MCxmcmVxOi4wMTAsc3BkOi40NiwgIHJMOlsyLDM4LDEwMF0sIHJSOls2LDEwMCwxODVdfSwKICAgIHt5Oi41MCxhbXA6LjA0MCxmcmVxOi4wMTEsc3BkOi41NywgIHJMOlszLDU1LDEzMl0sIHJSOlsxMCwxMjIsMjA4XX0sCiAgICB7eTouMzcsYW1wOi4wNDAsZnJlcTouMDEzLHNwZDouNzAsICByTDpbNSw3NSwxNjJdLCByUjpbMTYsMTQ1LDIyNV19LAogICAge3k6LjI0LGFtcDouMDQwLGZyZXE6LjAxNSxzcGQ6Ljg2LCAgckw6WzgsOTgsMTkwXSwgclI6WzI4LDE2NSwyNDBdfSwKICBdOwoKICBmdW5jdGlvbiBkcmF3KCl7CiAgICByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoZHJhdyk7CiAgICB2YXIgVz1zLlcsSD1zLkgsY3R4PXMuY3R4OwogICAgLy8gYmcKICAgIHZhciBiZz1jdHguY3JlYXRlTGluZWFyR3JhZGllbnQoMCwwLDAsSCk7CiAgICBiZy5hZGRDb2xvclN0b3AoMCwnIzAwMDMwYScpOyBiZy5hZGRDb2xvclN0b3AoLjUsJyMwMDBhMTgnKTsgYmcuYWRkQ29sb3JTdG9wKDEsJyMwMDA2MGYnKTsKICAgIGN0eC5maWxsU3R5bGU9Ymc7IGN0eC5maWxsUmVjdCgwLDAsVyxIKTsKCiAgICBQQUlSUy5mb3JFYWNoKGZ1bmN0aW9uKHAsaSl7CiAgICAgIHZhciBiYXNlPUgqcC55LCBhbXA9SCpwLmFtcDsKICAgICAgLy8gTGVmdC1nb2luZyB3YXZlIChwcmltYXJ5IGZpbGwpCiAgICAgIHZhciBwTD13YXZlUHRzKFcsSCxiYXNlLGFtcCxwLmZyZXEscC5zcGQsIDAsICAxLCB0LCA4KTsKICAgICAgdmFyIHBSPXdhdmVQdHMoVyxILGJhc2UsYW1wLHAuZnJlcSxwLnNwZCwgTWF0aC5QSSwtMSwgdCwgOCk7CgogICAgICB2YXIgZ3JMPWN0eC5jcmVhdGVMaW5lYXJHcmFkaWVudCgwLGJhc2UtYW1wKjEuNSwwLEgpOwogICAgICBnckwuYWRkQ29sb3JTdG9wKDAsJ3JnYmEoJytwLnJMWzBdKycsJytwLnJMWzFdKycsJytwLnJMWzJdKycsLjcyKScpOwogICAgICBnckwuYWRkQ29sb3JTdG9wKDEsJ3JnYmEoMCwyLDgsLjApJyk7CiAgICAgIGRyYXdTbW9vdGgoY3R4LHBMLFcsSCxnckwsbnVsbCk7CgogICAgICB2YXIgZ3JSPWN0eC5jcmVhdGVMaW5lYXJHcmFkaWVudCgwLGJhc2UtYW1wKjEuNSwwLEgpOwogICAgICBnclIuYWRkQ29sb3JTdG9wKDAsJ3JnYmEoJytwLnJSWzBdKycsJytwLnJSWzFdKycsJytwLnJSWzJdKycsLjYwKScpOwogICAgICBnclIuYWRkQ29sb3JTdG9wKDEsJ3JnYmEoMCwyLDgsLjApJyk7CiAgICAgIGRyYXdTbW9vdGgoY3R4LHBSLFcsSCxnclIsbnVsbCk7CgogICAgICAvLyBCcmlnaHQgY3Jlc3QgbGluZXMKICAgICAgdmFyIGNyTD0ncmdiYSgnK01hdGgubWluKHAuckxbMF0rNjAsMjU1KSsnLCcrTWF0aC5taW4ocC5yTFsxXSs3MCwyNTUpKycsJytNYXRoLm1pbihwLnJMWzJdKzQwLDI1NSkrJywuOTApJzsKICAgICAgdmFyIGNyUj0ncmdiYSgnK01hdGgubWluKHAuclJbMF0rNTUsMjU1KSsnLCcrTWF0aC5taW4ocC5yUlsxXSs2NSwyNTUpKycsJytNYXRoLm1pbihwLnJSWzJdKzM1LDI1NSkrJywuODApJzsKICAgICAgZHJhd1Ntb290aChjdHgscEwsVyxILG51bGwsY3JMLDEuNCpkcHIpOwogICAgICBkcmF3U21vb3RoKGN0eCxwUixXLEgsbnVsbCxjclIsMS4yKmRwcik7CiAgICB9KTsKICAgIHQrPS4wMTY7CiAgfQogIGRyYXcoKTsKfSkoKTsKCi8qIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkAogICBCIOKAlCBXRUFWRSBSSUJCT05TCiAgIEVxdWFsLWFtcCByaWJib24gYmFuZHMgdGhhdCB2aXN1YWxseSB3ZWF2ZSBvdmVyL3VuZGVyCiAgIGVhY2ggb3RoZXIuIFVzZSBjbGlwIHRvIGFsdGVybmF0ZSB3aGljaCBpcyBvbiB0b3AuCuKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkCAqLwooZnVuY3Rpb24oKXsKICB2YXIgcz1zZXR1cCgnY0InLCdzQicpLCB0PTA7CiAgdmFyIEJBTkRTPVsKICAgIHt5Oi44NSxhbXA6LjAzOCxmcmVxOi4wMDgsc3BkOi4yNSxwaDowLjAsICBkOiAxLCByOjAsICBnOjEyLCBiOjQ1fSwKICAgIHt5Oi44NSxhbXA6LjAzOCxmcmVxOi4wMDgsc3BkOi4yNSxwaDpNYXRoLlBJLCBkOi0xLCByOjIsICBnOjU1LCBiOjEzNX0sCiAgICB7eTouNjgsYW1wOi4wMzgsZnJlcTouMDA5LHNwZDouMzMscGg6MS4wLCAgZDogMSwgcjoxLCAgZzozMCwgYjo4OH0sCiAgICB7eTouNjgsYW1wOi4wMzgsZnJlcTouMDA5LHNwZDouMzMscGg6TWF0aC5QSSsxLjAsZDotMSxyOjQsICBnOjg4LCBiOjE3NX0sCiAgICB7eTouNTEsYW1wOi4wMzgsZnJlcTouMDExLHNwZDouNDMscGg6Mi4wLCAgZDogMSwgcjozLCAgZzo1NSwgYjoxMzB9LAogICAge3k6LjUxLGFtcDouMDM4LGZyZXE6LjAxMSxzcGQ6LjQzLHBoOk1hdGguUEkrMi4wLGQ6LTEscjo4LCBnOjExNSwgYjoyMDV9LAogICAge3k6LjM0LGFtcDouMDM4LGZyZXE6LjAxMyxzcGQ6LjU1LHBoOjMuMCwgIGQ6IDEsIHI6NywgIGc6ODIsIGI6MTcwfSwKICAgIHt5Oi4zNCxhbXA6LjAzOCxmcmVxOi4wMTMsc3BkOi41NSxwaDpNYXRoLlBJKzMuMCxkOi0xLHI6MTgsZzoxNDIsIGI6MjI1fSwKICAgIHt5Oi4xOCxhbXA6LjAzNSxmcmVxOi4wMTUsc3BkOi43MCxwaDo0LjAsICBkOiAxLCByOjE0LCBnOjExNSxiOjIwNX0sCiAgICB7eTouMTgsYW1wOi4wMzUsZnJlcTouMDE1LHNwZDouNzAscGg6TWF0aC5QSSs0LjAsZDotMSxyOjM1LGc6MTY4LCBiOjIzOH0sCiAgXTsKCiAgZnVuY3Rpb24gZHJhdygpewogICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGRyYXcpOwogICAgdmFyIFc9cy5XLEg9cy5ILGN0eD1zLmN0eDsKICAgIHZhciBiZz1jdHguY3JlYXRlTGluZWFyR3JhZGllbnQoMCwwLDAsSCk7CiAgICBiZy5hZGRDb2xvclN0b3AoMCwnIzAwMDIwYScpOyBiZy5hZGRDb2xvclN0b3AoLjUsJyMwMDA4MTgnKTsgYmcuYWRkQ29sb3JTdG9wKDEsJyMwMDA1MGUnKTsKICAgIGN0eC5maWxsU3R5bGU9Ymc7IGN0eC5maWxsUmVjdCgwLDAsVyxIKTsKCiAgICAvLyBEcmF3IHBhaXJzIOKAlCByaWJib24gd2lkdGggPSAyKmFtcCwgYWx0ZXJuYXRlIHdoaWNoIGNyb3NzZXMgb24gdG9wCiAgICBmb3IodmFyIGJpPTA7Ymk8QkFORFMubGVuZ3RoO2JpKz0yKXsKICAgICAgdmFyIGJBPUJBTkRTW2JpXSwgYkI9QkFORFNbYmkrMV07CiAgICAgIHZhciBiYXNlPUgqYkEueSwgYW1wPUgqYkEuYW1wLCByaWJIPWFtcCowLjU1OwoKICAgICAgdmFyIHBBPXdhdmVQdHMoVyxILGJhc2UsYW1wLGJBLmZyZXEsYkEuc3BkLGJBLnBoLGJBLmQsdCw3KTsKICAgICAgdmFyIHBCPXdhdmVQdHMoVyxILGJhc2UsYW1wLGJCLmZyZXEsYkIuc3BkLGJCLnBoLGJCLmQsdCw3KTsKCiAgICAgIC8vIERyYXcgQSB1bmRlciBCCiAgICAgIHZhciBnckE9Y3R4LmNyZWF0ZUxpbmVhckdyYWRpZW50KDAsYmFzZS1hbXAqMiwwLGJhc2UrYW1wKi4zKTsKICAgICAgZ3JBLmFkZENvbG9yU3RvcCgwLCdyZ2JhKCcrYkEucisnLCcrYkEuZysnLCcrYkEuYisnLC4wKScpOwogICAgICBnckEuYWRkQ29sb3JTdG9wKC40LCdyZ2JhKCcrYkEucisnLCcrYkEuZysnLCcrYkEuYisnLC42NSknKTsKICAgICAgZ3JBLmFkZENvbG9yU3RvcCgxLCdyZ2JhKCcrYkEucisnLCcrYkEuZysnLCcrYkEuYisnLC4wKScpOwoKICAgICAgdmFyIHRvcEE9cEEubWFwKGZ1bmN0aW9uKHApe3JldHVybiB7eDpwLngseTpwLnktcmliSH07fSk7CiAgICAgIC8vIGZpbGwgcmliYm9uIEE6IGZyb20gdG9wIGVkZ2UgdG8gYm90dG9tIGVkZ2UKICAgICAgY3R4LmJlZ2luUGF0aCgpOwogICAgICBjdHgubW92ZVRvKHRvcEFbMF0ueCx0b3BBWzBdLnkpOwogICAgICBmb3IodmFyIGk9MDtpPHRvcEEubGVuZ3RoLTE7aSsrKXt2YXIgbXg9KHRvcEFbaV0ueCt0b3BBW2krMV0ueCkvMixteT0odG9wQVtpXS55K3RvcEFbaSsxXS55KS8yO2N0eC5xdWFkcmF0aWNDdXJ2ZVRvKHRvcEFbaV0ueCx0b3BBW2ldLnksbXgsbXkpO30KICAgICAgdmFyIGJvdEE9cEEubWFwKGZ1bmN0aW9uKHApe3JldHVybiB7eDpwLngseTpwLnkrcmliSH07fSk7CiAgICAgIGZvcih2YXIgaT1ib3RBLmxlbmd0aC0xO2k+PTA7aS0tKXt2YXIgbng9aT4wPyhib3RBW2ktMV0ueCtib3RBW2ldLngpLzI6Ym90QVswXS54LG55PWk+MD8oYm90QVtpLTFdLnkrYm90QVtpXS55KS8yOmJvdEFbMF0ueTtpZihpPT09Ym90QS5sZW5ndGgtMSljdHgubGluZVRvKGJvdEFbaV0ueCxib3RBW2ldLnkpO2Vsc2UgY3R4LnF1YWRyYXRpY0N1cnZlVG8oYm90QVtpXS54LGJvdEFbaV0ueSxueCxueSk7fQogICAgICBjdHguY2xvc2VQYXRoKCk7CiAgICAgIGN0eC5maWxsU3R5bGU9Z3JBOyBjdHguZmlsbCgpOwogICAgICAvLyBjcmVzdCBBCiAgICAgIGN0eC5iZWdpblBhdGgoKTsgY3R4Lm1vdmVUbyhwQVswXS54LHBBWzBdLnkpOwogICAgICBmb3IodmFyIGk9MDtpPHBBLmxlbmd0aC0xO2krKyl7dmFyIG14PShwQVtpXS54K3BBW2krMV0ueCkvMixteT0ocEFbaV0ueStwQVtpKzFdLnkpLzI7Y3R4LnF1YWRyYXRpY0N1cnZlVG8ocEFbaV0ueCxwQVtpXS55LG14LG15KTt9CiAgICAgIGN0eC5zdHJva2VTdHlsZT0ncmdiYSgnK01hdGgubWluKGJBLnIrNzAsMjU1KSsnLCcrTWF0aC5taW4oYkEuZys4MCwyNTUpKycsJytNYXRoLm1pbihiQS5iKzUwLDI1NSkrJywuODUpJzsKICAgICAgY3R4LmxpbmVXaWR0aD0xLjYqZHByOyBjdHguc3Ryb2tlKCk7CgogICAgICAvLyBEcmF3IEIgb24gdG9wCiAgICAgIHZhciBnckI9Y3R4LmNyZWF0ZUxpbmVhckdyYWRpZW50KDAsYmFzZS1hbXAqMiwwLGJhc2UrYW1wKi4zKTsKICAgICAgZ3JCLmFkZENvbG9yU3RvcCgwLCdyZ2JhKCcrYkIucisnLCcrYkIuZysnLCcrYkIuYisnLC4wKScpOwogICAgICBnckIuYWRkQ29sb3JTdG9wKC40LCdyZ2JhKCcrYkIucisnLCcrYkIuZysnLCcrYkIuYisnLC42MCknKTsKICAgICAgZ3JCLmFkZENvbG9yU3RvcCgxLCdyZ2JhKCcrYkIucisnLCcrYkIuZysnLCcrYkIuYisnLC4wKScpOwogICAgICB2YXIgdG9wQj1wQi5tYXAoZnVuY3Rpb24ocCl7cmV0dXJuIHt4OnAueCx5OnAueS1yaWJIfTt9KTsKICAgICAgdmFyIGJvdEI9cEIubWFwKGZ1bmN0aW9uKHApe3JldHVybiB7eDpwLngseTpwLnkrcmliSH07fSk7CiAgICAgIGN0eC5iZWdpblBhdGgoKTsKICAgICAgY3R4Lm1vdmVUbyh0b3BCWzBdLngsdG9wQlswXS55KTsKICAgICAgZm9yKHZhciBpPTA7aTx0b3BCLmxlbmd0aC0xO2krKyl7dmFyIG14PSh0b3BCW2ldLngrdG9wQltpKzFdLngpLzIsbXk9KHRvcEJbaV0ueSt0b3BCW2krMV0ueSkvMjtjdHgucXVhZHJhdGljQ3VydmVUbyh0b3BCW2ldLngsdG9wQltpXS55LG14LG15KTt9CiAgICAgIGZvcih2YXIgaT1ib3RCLmxlbmd0aC0xO2k+PTA7aS0tKXt2YXIgbng9aT4wPyhib3RCW2ktMV0ueCtib3RCW2ldLngpLzI6Ym90QlswXS54LG55PWk+MD8oYm90QltpLTFdLnkrYm90QltpXS55KS8yOmJvdEJbMF0ueTtpZihpPT09Ym90Qi5sZW5ndGgtMSljdHgubGluZVRvKGJvdEJbaV0ueCxib3RCW2ldLnkpO2Vsc2UgY3R4LnF1YWRyYXRpY0N1cnZlVG8oYm90QltpXS54LGJvdEJbaV0ueSxueCxueSk7fQogICAgICBjdHguY2xvc2VQYXRoKCk7CiAgICAgIGN0eC5maWxsU3R5bGU9Z3JCOyBjdHguZmlsbCgpOwogICAgICBjdHguYmVnaW5QYXRoKCk7IGN0eC5tb3ZlVG8ocEJbMF0ueCxwQlswXS55KTsKICAgICAgZm9yKHZhciBpPTA7aTxwQi5sZW5ndGgtMTtpKyspe3ZhciBteD0ocEJbaV0ueCtwQltpKzFdLngpLzIsbXk9KHBCW2ldLnkrcEJbaSsxXS55KS8yO2N0eC5xdWFkcmF0aWNDdXJ2ZVRvKHBCW2ldLngscEJbaV0ueSxteCxteSk7fQogICAgICBjdHguc3Ryb2tlU3R5bGU9J3JnYmEoJytNYXRoLm1pbihiQi5yKzY1LDI1NSkrJywnK01hdGgubWluKGJCLmcrNzUsMjU1KSsnLCcrTWF0aC5taW4oYkIuYis0NSwyNTUpKycsLjgwKSc7CiAgICAgIGN0eC5saW5lV2lkdGg9MS41KmRwcjsgY3R4LnN0cm9rZSgpOwogICAgfQogICAgdCs9LjAxNjsKICB9CiAgZHJhdygpOwp9KSgpOwoKLyog4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQCiAgIEMg4oCUIFBIQVNFIERBTkNFCiAgIFNhbWUgZnJlcXVlbmN5ICYgYW1wbGl0dWRlLCBwaGFzZS1zaGlmdGVkIGJ5IGV4YWN0CiAgIG9mZnNldHMg4oCUIGNyZWF0ZXMgcm9sbGluZyBpbnRlcmxvY2sgcGF0dGVybi4K4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQ4pWQICovCihmdW5jdGlvbigpewogIHZhciBzPXNldHVwKCdjQycsJ3NDJyksIHQ9MDsKICB2YXIgUk9XUz03OwogIHZhciBjb2xvcnM9WwogICAgWzAsICA4LCAgMjRdLFswLCAgMTgsIDUyXSxbMSwgIDMyLCA4OF0sCiAgICBbMSwgIDUwLCAxMjRdLFsyLCAgNzIsIDE1OF0sWzUsICA5NiwgMTg4XSwKICAgIFsxMCwgMTI0LDIxMl0sCiAgXTsKCiAgZnVuY3Rpb24gZHJhdygpewogICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGRyYXcpOwogICAgdmFyIFc9cy5XLEg9cy5ILGN0eD1zLmN0eDsKICAgIHZhciBiZz1jdHguY3JlYXRlTGluZWFyR3JhZGllbnQoMCwwLDAsSCk7CiAgICBiZy5hZGRDb2xvclN0b3AoMCwnIzAwMDMwYScpOyBiZy5hZGRDb2xvclN0b3AoLjU1LCcjMDAwYjFjJyk7IGJnLmFkZENvbG9yU3RvcCgxLCcjMDAwNjBlJyk7CiAgICBjdHguZmlsbFN0eWxlPWJnOyBjdHguZmlsbFJlY3QoMCwwLFcsSCk7CgogICAgdmFyIEFNUD1IKi4wNDI7IC8vIEFMTCB3YXZlcyBlcXVhbCBhbXBsaXR1ZGUKICAgIHZhciBGUkVRPS4wMDk1OwogICAgdmFyIFNQRCA9LjQyOwoKICAgIGZvcih2YXIgcmk9MDtyaTxST1dTO3JpKyspewogICAgICB2YXIgYmFzZVk9SCooLjg4IC0gcmkqLjExNSk7CiAgICAgIC8vIFBoYXNlLXNoaWZ0ZWQgYnkgcGkvUk9XUyAqIHJpLCBkaXJlY3Rpb24gYWx0ZXJuYXRlcwogICAgICB2YXIgZGlyPShyaSUyPT09MCk/MTotMTsKICAgICAgdmFyIHBoPShyaS9ST1dTKSpNYXRoLlBJKjI7CgogICAgICB2YXIgcHRzPVtdOwogICAgICB2YXIgbj1NYXRoLmNlaWwoVy85KSsyOwogICAgICBmb3IodmFyIGk9MDtpPG47aSsrKXsKICAgICAgICB2YXIgeD1pKjk7CiAgICAgICAgdmFyIHk9YmFzZVkKICAgICAgICAgICtNYXRoLnNpbih4KkZSRVEqZGlyICsgdCpTUEQgKyBwaCkqQU1QCiAgICAgICAgICArTWF0aC5zaW4oeCpGUkVRKmRpcioyICsgdCpTUEQqMS41ICsgcGgqLjcpKkFNUCouMzAKICAgICAgICAgICtNYXRoLmNvcyh4KkZSRVEqZGlyKi41IC0gdCpTUEQqLjY1ICsgcGgqMS4zKSpBTVAqLjE1OwogICAgICAgIHB0cy5wdXNoKHt4OngseTp5fSk7CiAgICAgIH0KCiAgICAgIHZhciBjPWNvbG9yc1tyaV07CiAgICAgIHZhciBhbHBoYT0uNTUrcmkqLjA0OwogICAgICB2YXIgZ3I9Y3R4LmNyZWF0ZUxpbmVhckdyYWRpZW50KDAsYmFzZVktQU1QKjIsMCxIKTsKICAgICAgZ3IuYWRkQ29sb3JTdG9wKDAsJ3JnYmEoJytjWzBdKycsJytjWzFdKycsJytjWzJdKycsJythbHBoYS50b0ZpeGVkKDIpKycpJyk7CiAgICAgIGdyLmFkZENvbG9yU3RvcCguNywncmdiYSgnK2NbMF0rJywnK2NbMV0rJywnK2NbMl0rJywnKyhhbHBoYSouNCkudG9GaXhlZCgyKSsnKScpOwogICAgICBnci5hZGRDb2xvclN0b3AoMSwncmdiYSgwLDMsMTAsLjk1KScpOwoKICAgICAgY3R4LmJlZ2luUGF0aCgpOwogICAgICBjdHgubW92ZVRvKDAsSCk7IGN0eC5saW5lVG8ocHRzWzBdLngscHRzWzBdLnkpOwogICAgICBmb3IodmFyIGk9MDtpPHB0cy5sZW5ndGgtMTtpKyspe3ZhciBteD0ocHRzW2ldLngrcHRzW2krMV0ueCkvMixteT0ocHRzW2ldLnkrcHRzW2krMV0ueSkvMjtjdHgucXVhZHJhdGljQ3VydmVUbyhwdHNbaV0ueCxwdHNbaV0ueSxteCxteSk7fQogICAgICBjdHgubGluZVRvKFcsSCk7IGN0eC5jbG9zZVBhdGgoKTsKICAgICAgY3R4LmZpbGxTdHlsZT1ncjsgY3R4LmZpbGwoKTsKCiAgICAgIGN0eC5iZWdpblBhdGgoKTsgY3R4Lm1vdmVUbyhwdHNbMF0ueCxwdHNbMF0ueSk7CiAgICAgIGZvcih2YXIgaT0wO2k8cHRzLmxlbmd0aC0xO2krKyl7dmFyIG14PShwdHNbaV0ueCtwdHNbaSsxXS54KS8yLG15PShwdHNbaV0ueStwdHNbaSsxXS55KS8yO2N0eC5xdWFkcmF0aWNDdXJ2ZVRvKHB0c1tpXS54LHB0c1tpXS55LG14LG15KTt9CiAgICAgIGN0eC5zdHJva2VTdHlsZT0ncmdiYSgnK01hdGgubWluKGNbMF0rNzUsMjU1KSsnLCcrTWF0aC5taW4oY1sxXSs5MCwyNTUpKycsJytNYXRoLm1pbihjWzJdKzU1LDI1NSkrJywnKyhhbHBoYSoxLjMpLnRvRml4ZWQoMikrJyknOwogICAgICBjdHgubGluZVdpZHRoPShyaT49ND8xLjg6MS4yKSpkcHI7IGN0eC5zdHJva2UoKTsKICAgIH0KICAgIHQrPS4wMTY7CiAgfQogIGRyYXcoKTsKfSkoKTsKCi8qIOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkAogICBEIOKAlCBERUVQIElOVEVSRkVSRU5DRQogICBXYXZlcyBnb2luZyBvcHBvc2l0ZSBkaXJlY3Rpb25zIHdpdGggc2FtZSBhbXAuCiAgIENvbXB1dGUgdHJ1ZSBzdXBlcnBvc2l0aW9uIFkg4oCUIGJyaWdodCBnbG93IGF0IG5vZGVzLgrilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAgKi8KKGZ1bmN0aW9uKCl7CiAgdmFyIHM9c2V0dXAoJ2NEJywnc0QnKSwgdD0wOwoKICBmdW5jdGlvbiBkcmF3KCl7CiAgICByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoZHJhdyk7CiAgICB2YXIgVz1zLlcsSD1zLkgsY3R4PXMuY3R4OwogICAgdmFyIGJnPWN0eC5jcmVhdGVMaW5lYXJHcmFkaWVudCgwLDAsMCxIKTsKICAgIGJnLmFkZENvbG9yU3RvcCgwLCcjMDAwMjA4Jyk7IGJnLmFkZENvbG9yU3RvcCguNSwnIzAwMDYxNCcpOyBiZy5hZGRDb2xvclN0b3AoMSwnIzAwMDQwYycpOwogICAgY3R4LmZpbGxTdHlsZT1iZzsgY3R4LmZpbGxSZWN0KDAsMCxXLEgpOwoKICAgIHZhciBMQVlFUlM9ODsKICAgIHZhciBBTVA9SCouMDQwOyAvLyBlcXVhbCBhbXBsaXR1ZGUgZXZlcnkgbGF5ZXIKICAgIHZhciBGUkVRPS4wMDkyOwogICAgdmFyIFNQRD0uMzg7CgogICAgZm9yKHZhciBsaT0wO2xpPExBWUVSUztsaSsrKXsKICAgICAgdmFyIGJhc2VZPUgqKC45MCAtIGxpKi4xMTIpOwogICAgICB2YXIgcGg9bGkqTWF0aC5QSS9MQVlFUlM7CiAgICAgIC8vIFN1cGVycG9zaXRpb246IHdhdmUgZ29pbmcgcmlnaHQgKyB3YXZlIGdvaW5nIGxlZnQgPSBzdGFuZGluZy13YXZlLWxpa2UKICAgICAgdmFyIFNURVA9Nywgbj1NYXRoLmNlaWwoVy9TVEVQKSsyLCBwdHM9W107CiAgICAgIGZvcih2YXIgaT0wO2k8bjtpKyspewogICAgICAgIHZhciB4PWkqU1RFUDsKICAgICAgICB2YXIgeVI9TWF0aC5zaW4oeCpGUkVRICArIHQqU1BEICsgcGgpKkFNUDsgIC8vIHJpZ2h0d2FyZAogICAgICAgIHZhciB5TD1NYXRoLnNpbih4KkZSRVEgIC0gdCpTUEQgKyBwaCkqQU1QOyAgLy8gbGVmdHdhcmQgKHNhbWUgYW1wKQogICAgICAgIC8vIFN1cGVycG9zZWQ6IGF2ZXJhZ2UgdGhlbSwgYWRkIHNlY29uZGFyeSBoYXJtb25pYwogICAgICAgIHZhciB5PWJhc2VZICsgKHlSK3lMKSouNTUKICAgICAgICAgICAgICAgICAgICArIE1hdGguc2luKHgqRlJFUSoyLjYxOCArIHQqU1BEKjEuNSArIHBoKjEuNykqQU1QKi4yNQogICAgICAgICAgICAgICAgICAgICsgTWF0aC5jb3MoeCpGUkVRKi42MTggIC0gdCpTUEQqLjggICsgcGgqLjkpKkFNUCouMTU7CiAgICAgICAgcHRzLnB1c2goe3g6eCx5Onl9KTsKICAgICAgfQoKICAgICAgLy8gQ29sb3I6IGJyaWdodCB3aGVyZSBpbnRlcmZlcmVuY2UgaXMgY29uc3RydWN0aXZlIChuZWFyIHBlYWtzKQogICAgICB2YXIgZnJhYz1saS9MQVlFUlM7CiAgICAgIHZhciByPU1hdGgucm91bmQoZnJhYyozNSk7CiAgICAgIHZhciBnPU1hdGgucm91bmQoOCtmcmFjKjE2Mik7CiAgICAgIHZhciBiPU1hdGgucm91bmQoMjIrZnJhYyoyMzApOwogICAgICB2YXIgYT0uNTUrbGkqLjAyNTsKCiAgICAgIHZhciBncj1jdHguY3JlYXRlTGluZWFyR3JhZGllbnQoMCxiYXNlWS1BTVAqMi41LDAsSCk7CiAgICAgIGdyLmFkZENvbG9yU3RvcCgwLCdyZ2JhKCcrcisnLCcrZysnLCcrYisnLCcrYS50b0ZpeGVkKDIpKycpJyk7CiAgICAgIGdyLmFkZENvbG9yU3RvcCguNjUsJ3JnYmEoJytNYXRoLm1heChyLTIsMCkrJywnK01hdGgubWF4KGctNiwwKSsnLCcrTWF0aC5tYXgoYi0yMiwwKSsnLCcrKGEqLjU1KS50b0ZpeGVkKDIpKycpJyk7CiAgICAgIGdyLmFkZENvbG9yU3RvcCgxLCdyZ2JhKDAsMiw4LC45OCknKTsKCiAgICAgIGN0eC5iZWdpblBhdGgoKTsKICAgICAgY3R4Lm1vdmVUbygwLEgpOyBjdHgubGluZVRvKHB0c1swXS54LHB0c1swXS55KTsKICAgICAgZm9yKHZhciBpPTA7aTxwdHMubGVuZ3RoLTE7aSsrKXt2YXIgbXg9KHB0c1tpXS54K3B0c1tpKzFdLngpLzIsbXk9KHB0c1tpXS55K3B0c1tpKzFdLnkpLzI7Y3R4LnF1YWRyYXRpY0N1cnZlVG8ocHRzW2ldLngscHRzW2ldLnksbXgsbXkpO30KICAgICAgY3R4LmxpbmVUbyhXLEgpOyBjdHguY2xvc2VQYXRoKCk7CiAgICAgIGN0eC5maWxsU3R5bGU9Z3I7IGN0eC5maWxsKCk7CgogICAgICAvLyBHbG93IGNyZXN0IOKAlCBicmlnaHRlciBhdCBjb25zdHJ1Y3RpdmUgbm9kZXMKICAgICAgY3R4LmJlZ2luUGF0aCgpOyBjdHgubW92ZVRvKHB0c1swXS54LHB0c1swXS55KTsKICAgICAgZm9yKHZhciBpPTA7aTxwdHMubGVuZ3RoLTE7aSsrKXt2YXIgbXg9KHB0c1tpXS54K3B0c1tpKzFdLngpLzIsbXk9KHB0c1tpXS55K3B0c1tpKzFdLnkpLzI7Y3R4LnF1YWRyYXRpY0N1cnZlVG8ocHRzW2ldLngscHRzW2ldLnksbXgsbXkpO30KICAgICAgY3R4LnN0cm9rZVN0eWxlPSdyZ2JhKCcrTWF0aC5taW4ocis4MCwyNTUpKycsJytNYXRoLm1pbihnKzk1LDI1NSkrJywnK01hdGgubWluKGIrNTUsMjU1KSsnLCcrKE1hdGgubWluKGEqMS40LDEpKS50b0ZpeGVkKDIpKycpJzsKICAgICAgY3R4LmxpbmVXaWR0aD0obGk+PTU/Mi4wOjEuMikqZHByOyBjdHguc3Ryb2tlKCk7CgogICAgICAvLyBOb2RlIGdsb3cgZG90cyDigJQgcG9pbnRzIG9mIG1heCBjb25zdHJ1Y3RpdmUgaW50ZXJmZXJlbmNlCiAgICAgIGlmKGxpPj00KXsKICAgICAgICBmb3IodmFyIGk9MTtpPHB0cy5sZW5ndGgtMTtpKyspewogICAgICAgICAgdmFyIGR5X3ByZXY9cHRzW2ldLnktcHRzW2ktMV0ueSwgZHlfbmV4dD1wdHNbaSsxXS55LXB0c1tpXS55OwogICAgICAgICAgaWYoZHlfcHJldjwwJiZkeV9uZXh0PjApeyAvLyBsb2NhbCBtaW5pbXVtID0gcGVhayBjb25zdHJ1Y3RpdmUKICAgICAgICAgICAgdmFyIGdsb3c9Y3R4LmNyZWF0ZVJhZGlhbEdyYWRpZW50KHB0c1tpXS54LHB0c1tpXS55LDAscHRzW2ldLngscHRzW2ldLnksMTgqZHByKTsKICAgICAgICAgICAgZ2xvdy5hZGRDb2xvclN0b3AoMCwncmdiYSgnK01hdGgubWluKHIrMTAwLDI1NSkrJywnK01hdGgubWluKGcrMTIwLDI1NSkrJywyNTUsLjM1KScpOwogICAgICAgICAgICBnbG93LmFkZENvbG9yU3RvcCgxLCdyZ2JhKDAsODAsMTgwLDApJyk7CiAgICAgICAgICAgIGN0eC5maWxsU3R5bGU9Z2xvdzsKICAgICAgICAgICAgY3R4LmJlZ2luUGF0aCgpOyBjdHguYXJjKHB0c1tpXS54LHB0c1tpXS55LDE4KmRwciwwLE1hdGguUEkqMik7IGN0eC5maWxsKCk7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgICB0Kz0uMDE2OwogIH0KICBkcmF3KCk7Cn0pKCk7Cjwvc2NyaXB0Pgo8L2JvZHk+CjwvaHRtbD4K"}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Wave Interference Preview — IN GLOBE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#05080f;font-family:'Segoe UI',sans-serif;padding:20px}
+h1{color:#fff;text-align:center;font-size:18px;margin-bottom:4px}
+p.sub{color:#41B0FF;text-align:center;font-size:11px;margin-bottom:20px}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0}
+.scene{position:relative;border-radius:16px;overflow:hidden;margin-bottom:18px;border:2px solid #1e2d44}
+.scene canvas{width:100%!important;height:100%!important}
+.label{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.65);padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+.lname{color:#fff;font-size:13px;font-weight:800}
+.ldesc{color:#8899aa;font-size:10px;margin-top:2px}
+.ltag{display:inline-block;background:rgba(65,176,255,.15);color:#41B0FF;font-size:9px;font-weight:800;padding:2px 7px;border-radius:10px;margin-right:3px}
+.mock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.mlogo{color:#fff;font-size:13px;font-weight:800;letter-spacing:2px;text-shadow:0 2px 10px rgba(0,0,0,.8);margin-bottom:10px}
+.mcard{background:rgba(255,255,255,.93);border-radius:10px;padding:10px 16px;width:150px;text-align:center}
+.mtitle{font-size:10px;font-weight:800;color:#01428D;margin-bottom:7px}
+.mfield{background:#f0f4fa;border:1px solid #dde4ef;border-radius:5px;height:18px;margin-bottom:4px}
+.mbtn{background:linear-gradient(135deg,#01428D,#0256B8);border-radius:5px;height:20px;margin-top:3px}
+.badge{background:#01428D;color:#fff;font-size:10px;font-weight:800;padding:2px 9px;border-radius:20px}
+</style>
+</head>
+<body>
+<h1>🌊 คลื่นขนาดเท่ากัน แทรกสอดสลับกัน</h1>
+<p class="sub">แต่ละแบบใช้ technique ต่างกัน — เลือกแบบที่ชอบแล้วแจ้งหมายเลข</p>
+
+<!-- Scene A -->
+<div class="scene" style="height:240px" id="sA">
+  <canvas id="cA"></canvas>
+  <div class="mock"><div class="mlogo">IN GL⊙BE · LABORATORY</div><div class="mcard"><div class="mtitle">RM Stock System</div><div class="mfield"></div><div class="mfield"></div><div class="mbtn"></div></div></div>
+  <div class="label"><div><span class="badge">แบบที่ 1</span><div class="lname">Crossing Layers</div><div class="ldesc">คลื่นเท่ากันวิ่งสวน ตัดกันสร้าง X-pattern สลับสี Navy↔Blue</div><span class="ltag">Symmetric</span><span class="ltag">Clean Cross</span></div></div>
+</div>
+
+<!-- Scene B -->
+<div class="scene" style="height:240px" id="sB">
+  <canvas id="cB"></canvas>
+  <div class="mock"><div class="mlogo">IN GL⊙BE · LABORATORY</div><div class="mcard"><div class="mtitle">RM Stock System</div><div class="mfield"></div><div class="mfield"></div><div class="mbtn"></div></div></div>
+  <div class="label"><div><span class="badge">แบบที่ 2</span><div class="lname">Weave Ribbons</div><div class="ldesc">คลื่นเท่ากันเป็นริบบิ้นโปร่งแสง แทรกสอดเหมือนสานกัน</div><span class="ltag">Translucent</span><span class="ltag">Ribbon</span></div></div>
+</div>
+
+<!-- Scene C -->
+<div class="scene" style="height:240px" id="sC">
+  <canvas id="cC"></canvas>
+  <div class="mock"><div class="mlogo">IN GL⊙BE · LABORATORY</div><div class="mcard"><div class="mtitle">RM Stock System</div><div class="mfield"></div><div class="mfield"></div><div class="mbtn"></div></div></div>
+  <div class="label"><div><span class="badge">แบบที่ 3</span><div class="lname">Phase Dance</div><div class="ldesc">คลื่นเท่ากัน phase ต่างกัน ไหลสลับขึ้นลงพร้อมกัน เหมือนเต้น</div><span class="ltag">Phase Shift</span><span class="ltag">Rhythmic</span></div></div>
+</div>
+
+<!-- Scene D -->
+<div class="scene" style="height:240px" id="sD">
+  <canvas id="cD"></canvas>
+  <div class="mock"><div class="mlogo">IN GL⊙BE · LABORATORY</div><div class="mcard"><div class="mtitle">RM Stock System</div><div class="mfield"></div><div class="mfield"></div><div class="mbtn"></div></div></div>
+  <div class="label"><div><span class="badge">แบบที่ 4</span><div class="lname">Deep Interference</div><div class="ldesc">คลื่นสวนทาง สร้าง interference node จุดสว่างตรงที่ตัดกัน</div><span class="ltag">Node Glow</span><span class="ltag">Dark Deep</span></div></div>
+</div>
+
+<script>
+var dpr = window.devicePixelRatio||1;
+
+/* ── helper: setup canvas ── */
+function setup(id, sceneId){
+  var cv = document.getElementById(id);
+  var sc = document.getElementById(sceneId);
+  function resize(){
+    cv.width  = sc.offsetWidth  * dpr;
+    cv.height = sc.offsetHeight * dpr;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+  return {cv:cv, ctx:cv.getContext('2d'), get W(){return cv.width;}, get H(){return cv.height;}};
+}
+
+/* ── bezier wave pts ── */
+function wavePts(W, H, baseY, amp, freq, spd, ph, dir, t, step){
+  var f = freq * dir, pts = [];
+  var n = Math.ceil(W/step)+2;
+  for(var i=0;i<n;i++){
+    var x = i*step;
+    var y = baseY
+      + Math.sin(x*f + t*spd + ph)*amp
+      + Math.sin(x*f*2 + t*spd*1.5 + ph*.7)*amp*.28
+      + Math.cos(x*f*.5 - t*spd*.6 + ph*1.4)*amp*.14;
+    pts.push({x:x,y:y});
+  }
+  return pts;
+}
+
+function drawSmooth(ctx, pts, W, H, fillStyle, strokeStyle, lw){
+  ctx.beginPath();
+  ctx.moveTo(0,H); ctx.lineTo(pts[0].x,pts[0].y);
+  for(var i=0;i<pts.length-1;i++){
+    var mx=(pts[i].x+pts[i+1].x)/2, my=(pts[i].y+pts[i+1].y)/2;
+    ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);
+  }
+  ctx.lineTo(W,H); ctx.closePath();
+  if(fillStyle){ctx.fillStyle=fillStyle;ctx.fill();}
+  if(strokeStyle){
+    ctx.beginPath(); ctx.moveTo(pts[0].x,pts[0].y);
+    for(var i=0;i<pts.length-1;i++){
+      var mx=(pts[i].x+pts[i+1].x)/2, my=(pts[i].y+pts[i+1].y)/2;
+      ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);
+    }
+    ctx.strokeStyle=strokeStyle; ctx.lineWidth=lw||1.5; ctx.stroke();
+  }
+}
+
+/* ══════════════════════════════════════════════════
+   A — CROSSING LAYERS
+   Equal-amplitude waves going opposite directions,
+   each fills from its surface down. Where they cross
+   the blend creates bright nodes.
+══════════════════════════════════════════════════ */
+(function(){
+  var s=setup('cA','sA'), t=0;
+  // 6 pairs: each pair = (→ wave, ← wave) at same Y, same amp
+  var PAIRS=[
+    {y:.88,amp:.040,freq:.008,spd:.28,  rL:[1,14,48],  rR:[2,58,130]},
+    {y:.76,amp:.040,freq:.009,spd:.36,  rL:[1,24,72],  rR:[4,80,160]},
+    {y:.63,amp:.040,freq:.010,spd:.46,  rL:[2,38,100], rR:[6,100,185]},
+    {y:.50,amp:.040,freq:.011,spd:.57,  rL:[3,55,132], rR:[10,122,208]},
+    {y:.37,amp:.040,freq:.013,spd:.70,  rL:[5,75,162], rR:[16,145,225]},
+    {y:.24,amp:.040,freq:.015,spd:.86,  rL:[8,98,190], rR:[28,165,240]},
+  ];
+
+  function draw(){
+    requestAnimationFrame(draw);
+    var W=s.W,H=s.H,ctx=s.ctx;
+    // bg
+    var bg=ctx.createLinearGradient(0,0,0,H);
+    bg.addColorStop(0,'#00030a'); bg.addColorStop(.5,'#000a18'); bg.addColorStop(1,'#00060f');
+    ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+
+    PAIRS.forEach(function(p,i){
+      var base=H*p.y, amp=H*p.amp;
+      // Left-going wave (primary fill)
+      var pL=wavePts(W,H,base,amp,p.freq,p.spd, 0,  1, t, 8);
+      var pR=wavePts(W,H,base,amp,p.freq,p.spd, Math.PI,-1, t, 8);
+
+      var grL=ctx.createLinearGradient(0,base-amp*1.5,0,H);
+      grL.addColorStop(0,'rgba('+p.rL[0]+','+p.rL[1]+','+p.rL[2]+',.72)');
+      grL.addColorStop(1,'rgba(0,2,8,.0)');
+      drawSmooth(ctx,pL,W,H,grL,null);
+
+      var grR=ctx.createLinearGradient(0,base-amp*1.5,0,H);
+      grR.addColorStop(0,'rgba('+p.rR[0]+','+p.rR[1]+','+p.rR[2]+',.60)');
+      grR.addColorStop(1,'rgba(0,2,8,.0)');
+      drawSmooth(ctx,pR,W,H,grR,null);
+
+      // Bright crest lines
+      var crL='rgba('+Math.min(p.rL[0]+60,255)+','+Math.min(p.rL[1]+70,255)+','+Math.min(p.rL[2]+40,255)+',.90)';
+      var crR='rgba('+Math.min(p.rR[0]+55,255)+','+Math.min(p.rR[1]+65,255)+','+Math.min(p.rR[2]+35,255)+',.80)';
+      drawSmooth(ctx,pL,W,H,null,crL,1.4*dpr);
+      drawSmooth(ctx,pR,W,H,null,crR,1.2*dpr);
+    });
+    t+=.016;
+  }
+  draw();
+})();
+
+/* ══════════════════════════════════════════════════
+   B — WEAVE RIBBONS
+   Equal-amp ribbon bands that visually weave over/under
+   each other. Use clip to alternate which is on top.
+══════════════════════════════════════════════════ */
+(function(){
+  var s=setup('cB','sB'), t=0;
+  var BANDS=[
+    {y:.85,amp:.038,freq:.008,spd:.25,ph:0.0,  d: 1, r:0,  g:12, b:45},
+    {y:.85,amp:.038,freq:.008,spd:.25,ph:Math.PI, d:-1, r:2,  g:55, b:135},
+    {y:.68,amp:.038,freq:.009,spd:.33,ph:1.0,  d: 1, r:1,  g:30, b:88},
+    {y:.68,amp:.038,freq:.009,spd:.33,ph:Math.PI+1.0,d:-1,r:4,  g:88, b:175},
+    {y:.51,amp:.038,freq:.011,spd:.43,ph:2.0,  d: 1, r:3,  g:55, b:130},
+    {y:.51,amp:.038,freq:.011,spd:.43,ph:Math.PI+2.0,d:-1,r:8, g:115, b:205},
+    {y:.34,amp:.038,freq:.013,spd:.55,ph:3.0,  d: 1, r:7,  g:82, b:170},
+    {y:.34,amp:.038,freq:.013,spd:.55,ph:Math.PI+3.0,d:-1,r:18,g:142, b:225},
+    {y:.18,amp:.035,freq:.015,spd:.70,ph:4.0,  d: 1, r:14, g:115,b:205},
+    {y:.18,amp:.035,freq:.015,spd:.70,ph:Math.PI+4.0,d:-1,r:35,g:168, b:238},
+  ];
+
+  function draw(){
+    requestAnimationFrame(draw);
+    var W=s.W,H=s.H,ctx=s.ctx;
+    var bg=ctx.createLinearGradient(0,0,0,H);
+    bg.addColorStop(0,'#00020a'); bg.addColorStop(.5,'#000818'); bg.addColorStop(1,'#00050e');
+    ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+
+    // Draw pairs — ribbon width = 2*amp, alternate which crosses on top
+    for(var bi=0;bi<BANDS.length;bi+=2){
+      var bA=BANDS[bi], bB=BANDS[bi+1];
+      var base=H*bA.y, amp=H*bA.amp, ribH=amp*0.55;
+
+      var pA=wavePts(W,H,base,amp,bA.freq,bA.spd,bA.ph,bA.d,t,7);
+      var pB=wavePts(W,H,base,amp,bB.freq,bB.spd,bB.ph,bB.d,t,7);
+
+      // Draw A under B
+      var grA=ctx.createLinearGradient(0,base-amp*2,0,base+amp*.3);
+      grA.addColorStop(0,'rgba('+bA.r+','+bA.g+','+bA.b+',.0)');
+      grA.addColorStop(.4,'rgba('+bA.r+','+bA.g+','+bA.b+',.65)');
+      grA.addColorStop(1,'rgba('+bA.r+','+bA.g+','+bA.b+',.0)');
+
+      var topA=pA.map(function(p){return {x:p.x,y:p.y-ribH};});
+      // fill ribbon A: from top edge to bottom edge
+      ctx.beginPath();
+      ctx.moveTo(topA[0].x,topA[0].y);
+      for(var i=0;i<topA.length-1;i++){var mx=(topA[i].x+topA[i+1].x)/2,my=(topA[i].y+topA[i+1].y)/2;ctx.quadraticCurveTo(topA[i].x,topA[i].y,mx,my);}
+      var botA=pA.map(function(p){return {x:p.x,y:p.y+ribH};});
+      for(var i=botA.length-1;i>=0;i--){var nx=i>0?(botA[i-1].x+botA[i].x)/2:botA[0].x,ny=i>0?(botA[i-1].y+botA[i].y)/2:botA[0].y;if(i===botA.length-1)ctx.lineTo(botA[i].x,botA[i].y);else ctx.quadraticCurveTo(botA[i].x,botA[i].y,nx,ny);}
+      ctx.closePath();
+      ctx.fillStyle=grA; ctx.fill();
+      // crest A
+      ctx.beginPath(); ctx.moveTo(pA[0].x,pA[0].y);
+      for(var i=0;i<pA.length-1;i++){var mx=(pA[i].x+pA[i+1].x)/2,my=(pA[i].y+pA[i+1].y)/2;ctx.quadraticCurveTo(pA[i].x,pA[i].y,mx,my);}
+      ctx.strokeStyle='rgba('+Math.min(bA.r+70,255)+','+Math.min(bA.g+80,255)+','+Math.min(bA.b+50,255)+',.85)';
+      ctx.lineWidth=1.6*dpr; ctx.stroke();
+
+      // Draw B on top
+      var grB=ctx.createLinearGradient(0,base-amp*2,0,base+amp*.3);
+      grB.addColorStop(0,'rgba('+bB.r+','+bB.g+','+bB.b+',.0)');
+      grB.addColorStop(.4,'rgba('+bB.r+','+bB.g+','+bB.b+',.60)');
+      grB.addColorStop(1,'rgba('+bB.r+','+bB.g+','+bB.b+',.0)');
+      var topB=pB.map(function(p){return {x:p.x,y:p.y-ribH};});
+      var botB=pB.map(function(p){return {x:p.x,y:p.y+ribH};});
+      ctx.beginPath();
+      ctx.moveTo(topB[0].x,topB[0].y);
+      for(var i=0;i<topB.length-1;i++){var mx=(topB[i].x+topB[i+1].x)/2,my=(topB[i].y+topB[i+1].y)/2;ctx.quadraticCurveTo(topB[i].x,topB[i].y,mx,my);}
+      for(var i=botB.length-1;i>=0;i--){var nx=i>0?(botB[i-1].x+botB[i].x)/2:botB[0].x,ny=i>0?(botB[i-1].y+botB[i].y)/2:botB[0].y;if(i===botB.length-1)ctx.lineTo(botB[i].x,botB[i].y);else ctx.quadraticCurveTo(botB[i].x,botB[i].y,nx,ny);}
+      ctx.closePath();
+      ctx.fillStyle=grB; ctx.fill();
+      ctx.beginPath(); ctx.moveTo(pB[0].x,pB[0].y);
+      for(var i=0;i<pB.length-1;i++){var mx=(pB[i].x+pB[i+1].x)/2,my=(pB[i].y+pB[i+1].y)/2;ctx.quadraticCurveTo(pB[i].x,pB[i].y,mx,my);}
+      ctx.strokeStyle='rgba('+Math.min(bB.r+65,255)+','+Math.min(bB.g+75,255)+','+Math.min(bB.b+45,255)+',.80)';
+      ctx.lineWidth=1.5*dpr; ctx.stroke();
+    }
+    t+=.016;
+  }
+  draw();
+})();
+
+/* ══════════════════════════════════════════════════
+   C — PHASE DANCE
+   Same frequency & amplitude, phase-shifted by exact
+   offsets — creates rolling interlock pattern.
+══════════════════════════════════════════════════ */
+(function(){
+  var s=setup('cC','sC'), t=0;
+  var ROWS=7;
+  var colors=[
+    [0,  8,  24],[0,  18, 52],[1,  32, 88],
+    [1,  50, 124],[2,  72, 158],[5,  96, 188],
+    [10, 124,212],
+  ];
+
+  function draw(){
+    requestAnimationFrame(draw);
+    var W=s.W,H=s.H,ctx=s.ctx;
+    var bg=ctx.createLinearGradient(0,0,0,H);
+    bg.addColorStop(0,'#00030a'); bg.addColorStop(.55,'#000b1c'); bg.addColorStop(1,'#00060e');
+    ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+
+    var AMP=H*.042; // ALL waves equal amplitude
+    var FREQ=.0095;
+    var SPD =.42;
+
+    for(var ri=0;ri<ROWS;ri++){
+      var baseY=H*(.88 - ri*.115);
+      // Phase-shifted by pi/ROWS * ri, direction alternates
+      var dir=(ri%2===0)?1:-1;
+      var ph=(ri/ROWS)*Math.PI*2;
+
+      var pts=[];
+      var n=Math.ceil(W/9)+2;
+      for(var i=0;i<n;i++){
+        var x=i*9;
+        var y=baseY
+          +Math.sin(x*FREQ*dir + t*SPD + ph)*AMP
+          +Math.sin(x*FREQ*dir*2 + t*SPD*1.5 + ph*.7)*AMP*.30
+          +Math.cos(x*FREQ*dir*.5 - t*SPD*.65 + ph*1.3)*AMP*.15;
+        pts.push({x:x,y:y});
+      }
+
+      var c=colors[ri];
+      var alpha=.55+ri*.04;
+      var gr=ctx.createLinearGradient(0,baseY-AMP*2,0,H);
+      gr.addColorStop(0,'rgba('+c[0]+','+c[1]+','+c[2]+','+alpha.toFixed(2)+')');
+      gr.addColorStop(.7,'rgba('+c[0]+','+c[1]+','+c[2]+','+(alpha*.4).toFixed(2)+')');
+      gr.addColorStop(1,'rgba(0,3,10,.95)');
+
+      ctx.beginPath();
+      ctx.moveTo(0,H); ctx.lineTo(pts[0].x,pts[0].y);
+      for(var i=0;i<pts.length-1;i++){var mx=(pts[i].x+pts[i+1].x)/2,my=(pts[i].y+pts[i+1].y)/2;ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);}
+      ctx.lineTo(W,H); ctx.closePath();
+      ctx.fillStyle=gr; ctx.fill();
+
+      ctx.beginPath(); ctx.moveTo(pts[0].x,pts[0].y);
+      for(var i=0;i<pts.length-1;i++){var mx=(pts[i].x+pts[i+1].x)/2,my=(pts[i].y+pts[i+1].y)/2;ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);}
+      ctx.strokeStyle='rgba('+Math.min(c[0]+75,255)+','+Math.min(c[1]+90,255)+','+Math.min(c[2]+55,255)+','+(alpha*1.3).toFixed(2)+')';
+      ctx.lineWidth=(ri>=4?1.8:1.2)*dpr; ctx.stroke();
+    }
+    t+=.016;
+  }
+  draw();
+})();
+
+/* ══════════════════════════════════════════════════
+   D — DEEP INTERFERENCE
+   Waves going opposite directions with same amp.
+   Compute true superposition Y — bright glow at nodes.
+══════════════════════════════════════════════════ */
+(function(){
+  var s=setup('cD','sD'), t=0;
+
+  function draw(){
+    requestAnimationFrame(draw);
+    var W=s.W,H=s.H,ctx=s.ctx;
+    var bg=ctx.createLinearGradient(0,0,0,H);
+    bg.addColorStop(0,'#000208'); bg.addColorStop(.5,'#000614'); bg.addColorStop(1,'#00040c');
+    ctx.fillStyle=bg; ctx.fillRect(0,0,W,H);
+
+    var LAYERS=8;
+    var AMP=H*.040; // equal amplitude every layer
+    var FREQ=.0092;
+    var SPD=.38;
+
+    for(var li=0;li<LAYERS;li++){
+      var baseY=H*(.90 - li*.112);
+      var ph=li*Math.PI/LAYERS;
+      // Superposition: wave going right + wave going left = standing-wave-like
+      var STEP=7, n=Math.ceil(W/STEP)+2, pts=[];
+      for(var i=0;i<n;i++){
+        var x=i*STEP;
+        var yR=Math.sin(x*FREQ  + t*SPD + ph)*AMP;  // rightward
+        var yL=Math.sin(x*FREQ  - t*SPD + ph)*AMP;  // leftward (same amp)
+        // Superposed: average them, add secondary harmonic
+        var y=baseY + (yR+yL)*.55
+                    + Math.sin(x*FREQ*2.618 + t*SPD*1.5 + ph*1.7)*AMP*.25
+                    + Math.cos(x*FREQ*.618  - t*SPD*.8  + ph*.9)*AMP*.15;
+        pts.push({x:x,y:y});
+      }
+
+      // Color: bright where interference is constructive (near peaks)
+      var frac=li/LAYERS;
+      var r=Math.round(frac*35);
+      var g=Math.round(8+frac*162);
+      var b=Math.round(22+frac*230);
+      var a=.55+li*.025;
+
+      var gr=ctx.createLinearGradient(0,baseY-AMP*2.5,0,H);
+      gr.addColorStop(0,'rgba('+r+','+g+','+b+','+a.toFixed(2)+')');
+      gr.addColorStop(.65,'rgba('+Math.max(r-2,0)+','+Math.max(g-6,0)+','+Math.max(b-22,0)+','+(a*.55).toFixed(2)+')');
+      gr.addColorStop(1,'rgba(0,2,8,.98)');
+
+      ctx.beginPath();
+      ctx.moveTo(0,H); ctx.lineTo(pts[0].x,pts[0].y);
+      for(var i=0;i<pts.length-1;i++){var mx=(pts[i].x+pts[i+1].x)/2,my=(pts[i].y+pts[i+1].y)/2;ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);}
+      ctx.lineTo(W,H); ctx.closePath();
+      ctx.fillStyle=gr; ctx.fill();
+
+      // Glow crest — brighter at constructive nodes
+      ctx.beginPath(); ctx.moveTo(pts[0].x,pts[0].y);
+      for(var i=0;i<pts.length-1;i++){var mx=(pts[i].x+pts[i+1].x)/2,my=(pts[i].y+pts[i+1].y)/2;ctx.quadraticCurveTo(pts[i].x,pts[i].y,mx,my);}
+      ctx.strokeStyle='rgba('+Math.min(r+80,255)+','+Math.min(g+95,255)+','+Math.min(b+55,255)+','+(Math.min(a*1.4,1)).toFixed(2)+')';
+      ctx.lineWidth=(li>=5?2.0:1.2)*dpr; ctx.stroke();
+
+      // Node glow dots — points of max constructive interference
+      if(li>=4){
+        for(var i=1;i<pts.length-1;i++){
+          var dy_prev=pts[i].y-pts[i-1].y, dy_next=pts[i+1].y-pts[i].y;
+          if(dy_prev<0&&dy_next>0){ // local minimum = peak constructive
+            var glow=ctx.createRadialGradient(pts[i].x,pts[i].y,0,pts[i].x,pts[i].y,18*dpr);
+            glow.addColorStop(0,'rgba('+Math.min(r+100,255)+','+Math.min(g+120,255)+',255,.35)');
+            glow.addColorStop(1,'rgba(0,80,180,0)');
+            ctx.fillStyle=glow;
+            ctx.beginPath(); ctx.arc(pts[i].x,pts[i].y,18*dpr,0,Math.PI*2); ctx.fill();
+          }
+        }
+      }
+    }
+    t+=.016;
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
