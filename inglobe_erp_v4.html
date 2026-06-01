@@ -217,8 +217,10 @@ html,body{height:100%;overflow:hidden;font-family:'Sarabun',sans-serif;backgroun
 .qccl{font-size:10px;color:var(--mid);font-weight:700;display:block;margin-bottom:1px;text-transform:uppercase;letter-spacing:.3px}
 .qccv{font-size:13px;font-weight:800;color:var(--dk)}
 .qca2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.qca2.qca3{grid-template-columns:1fr 1fr}
 .qcap{padding:11px;background:#E8F5E9;color:#1B7A3E;border:1.5px solid #A5D6A7;border-radius:var(--rx);font-size:13px;font-weight:800;cursor:pointer;text-align:center;font-family:'Sarabun',sans-serif}
 .qcrj{padding:11px;background:#FEF0E6;color:#C8550F;border:1.5px solid #FFCC80;border-radius:var(--rx);font-size:13px;font-weight:800;cursor:pointer;text-align:center;font-family:'Sarabun',sans-serif}
+.qced{grid-column:1/-1;padding:10px;background:#E8F0FB;color:var(--navy);border:1.5px solid #C8D8F0;border-radius:var(--rx);font-size:13px;font-weight:800;cursor:pointer;text-align:center;font-family:'Sarabun',sans-serif}
 .scr{display:flex;align-items:center;padding:9px 0;border-bottom:1px solid var(--bg);font-size:13px;gap:8px}
 .scr:last-child{border-bottom:none}
 .scbd{width:32px;text-align:center;flex-shrink:0}
@@ -448,6 +450,7 @@ select option{color:var(--dk)}
 
 #rm-edit-ov.show{display:flex!important}
 #usr-edit-ov.show{display:flex!important}
+#edrov.show{display:flex!important}
 
 #hdr-wave{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 .hi{position:relative;z-index:1}
@@ -1472,7 +1475,7 @@ button.prd-btn {
         <div style="display:grid;grid-template-columns:1fr;gap:7px;margin-bottom:7px">
           <div class="fld" style="margin-bottom:0"><label>ระดับตำแหน่ง</label>
             <div class="rm-cdd dept-cdd pos-cdd" id="nupos-cdd">
-              <input class="dept-cdd-input" id="nupos" value="L1 Staff" placeholder="เลือกระดับตำแหน่ง" autocomplete="off" onfocus="openPositionCdd('nupos')" oninput="filterPositionCdd('nupos')" onkeydown="positionCddKey(event,'nupos')">
+              <input class="dept-cdd-input" id="nupos" placeholder="เลือกระดับตำแหน่ง" autocomplete="off" onfocus="openPositionCdd('nupos')" oninput="filterPositionCdd('nupos')" onkeydown="positionCddKey(event,'nupos')">
               <button type="button" class="dept-cdd-arr" onclick="togglePositionCdd('nupos')" aria-label="เลือกระดับตำแหน่ง"><span class="rm-cdd-arr">▾</span></button>
               <div class="rm-cdd-panel"><div class="rm-cdd-list" id="nupos-list"></div></div>
             </div>
@@ -2696,7 +2699,8 @@ function renQC(){
       '<div class="qcc2"><span class="qccl">วันหมดอายุ</span><div class="qccv">'+(r.expDate||'-')+'</div></div>'+
       '</div>'+
       (r.recorder?'<div style="font-size:12px;color:var(--mid);margin-bottom:8px">บันทึกโดย: '+r.recorder+(r.supplier?' · '+r.supplier:'')+'</div>':'')+
-      '<div class="qca2">'+
+      '<div class="qca2 qca3">'+
+      '<button class="qced" onclick="editQCR(\''+r.id+'\')">✏️ แก้ไขข้อมูลก่อน QC</button>'+
       '<button class="qcap" onclick="qcAp(\''+r.id+'\')">✓ อนุมัติเข้าคลัง</button>'+
       '<button class="qcrj" onclick="qcRj(\''+r.id+'\')">✗ ไม่ผ่าน QC</button>'+
       '</div></div>';
@@ -3723,7 +3727,7 @@ function addUsr(){
   r=rememberDept(r);
   state.users.push({id:gId(),username:u,password:p,fullName:n,role:r,position:position});saveSt();
   ['nuu','nup','nun','nur'].forEach(function(id){document.getElementById(id).value='';});
-  document.getElementById('nupos').value='L1 Staff';
+  document.getElementById('nupos').value='';
   showT('✓ เพิ่มผู้ใช้สำเร็จ','ok');renSet();
 }
 function delUsr(id){
@@ -4398,30 +4402,41 @@ if(cu){updateContextLabels();applyFinancialAccess();iSF();initF();renH();renStk(
 
 /* EDIT QC RECORD */
 function clEdR(){document.getElementById('edrov').classList.remove('show');}
+function findQCEdRec(id){
+  var idx=state.records.findIndex(function(x){return x.id===id;});
+  if(idx>=0)return{list:state.records,idx:idx,r:state.records[idx],source:'records'};
+  idx=state.qcPending.findIndex(function(x){return x.id===id;});
+  if(idx>=0)return{list:state.qcPending,idx:idx,r:state.qcPending[idx],source:'pending'};
+  return null;
+}
 function editQCR(id){
-  var r=state.records.find(function(x){return x.id===id;});if(!r)return;
+  var found=findQCEdRec(id);if(!found)return;
+  var r=found.r;
   var it=gI(r.itemId)||{};
   document.getElementById('edr-id').value=id;
-  document.getElementById('edr-sub').textContent=(it.name||'-')+' · '+(r.status||'QC')+' · '+(r.qcDate||r.date||'');
+  document.getElementById('edr-source').value=found.source;
+  document.getElementById('edr-sub').textContent=(it.name||'-')+' · '+(found.source==='pending'?'รอ QC':(r.status||'QC'))+' · '+(r.qcDate||r.date||'');
   document.getElementById('edr-date').value=r.date||'';
-  document.getElementById('edr-qty').value=r.qty||'';
-  document.getElementById('edr-price').value=r.price||'';
+  document.getElementById('edr-qty').value=r.qty!=null?r.qty:'';
+  document.getElementById('edr-price').value=r.price!=null?r.price:'';
   document.getElementById('edr-lot').value=r.lot||'';
   document.getElementById('edr-mfg').value=r.mfgDate||'';
   document.getElementById('edr-exp').value=r.expDate||'';
   document.getElementById('edr-docno').value=r.docNo||'';
   document.getElementById('edr-sup').value=r.supplier||'';
   document.getElementById('edr-proj').value=r.project||'';
-  document.getElementById('edr-note').value=r.note||'';
+  document.getElementById('edr-note').value=r.remark||r.note||'';
   document.getElementById('edrov').classList.add('show');
 }
 function saveEditR(){
   var id=document.getElementById('edr-id').value;
-  var idx=state.records.findIndex(function(x){return x.id===id;});
-  if(idx<0)return;
-  var r=state.records[idx];
-  var qty=parseFloat(document.getElementById('edr-qty').value)||r.qty;
-  var price=parseFloat(document.getElementById('edr-price').value)||r.price;
+  var found=findQCEdRec(id);
+  if(!found)return;
+  var r=found.r;
+  var qty=parseFloat(document.getElementById('edr-qty').value);
+  var price=parseFloat(document.getElementById('edr-price').value);
+  if(!isFinite(qty)||qty<=0){showT('กรุณากรอกจำนวนให้ถูกต้อง','er');return;}
+  if(!isFinite(price)||price<0){showT('กรุณากรอกราคาให้ถูกต้อง','er');return;}
   r.date=document.getElementById('edr-date').value||r.date;
   r.qty=qty; r.price=price; r.total=Math.round(qty*price*100)/100;
   r.lot=document.getElementById('edr-lot').value||r.lot;
@@ -4430,10 +4445,16 @@ function saveEditR(){
   r.docNo=document.getElementById('edr-docno').value||r.docNo;
   r.supplier=document.getElementById('edr-sup').value;
   r.project=document.getElementById('edr-proj').value;
-  r.note=document.getElementById('edr-note').value;
+  r.remark=document.getElementById('edr-note').value;
+  r.note=r.remark;
   var layer=state.layers.find(function(l){return l.recordId===id;});
-  if(layer){layer.date=r.date;layer.lot=r.lot;layer.unitCost=r.price;layer.mfgDate=r.mfgDate;layer.expDate=r.expDate;}
-  saveSt();renQCHis();clEdR();
+  if(layer){
+    var consumed=(parseFloat(layer.qtyReceived)||0)-(parseFloat(layer.qtyRemaining)||0);
+    layer.date=r.date;layer.lot=r.lot;layer.unitCost=r.price;layer.qtyReceived=r.qty;layer.qtyRemaining=Math.max(0,r.qty-Math.max(0,consumed));layer.exhausted=layer.qtyRemaining<=0;layer.mfgDate=r.mfgDate;layer.expDate=r.expDate;
+  }
+  saveSt();updQCb();
+  if(found.source==='pending')renQC();else renQCHis();
+  clEdR();
   showT('✅ แก้ไขเรียบร้อย','ok');
 }
 </script>
@@ -4479,6 +4500,68 @@ function saveEditR(){
       <div style="display:flex;gap:8px">
         <button onclick="closeEditItm()" class="cab">ยกเลิก</button>
         <button onclick="saveEditItm()" class="cfb">&#x1F4BE; บันทึกการแก้ไข</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="edrov" onclick="if(event.target===this)clEdR()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:500;align-items:center;justify-content:center;padding:16px">
+  <div style="background:#fff;border-radius:18px;width:100%;max-width:520px;max-height:90vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.25)">
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 20px 12px;border-bottom:1px solid var(--bg)">
+      <div>
+        <div style="font-size:16px;font-weight:800;color:var(--navy)">✏️ แก้ไขข้อมูล QC</div>
+        <div id="edr-sub" style="font-size:12px;color:var(--mid);font-weight:600;margin-top:2px"></div>
+      </div>
+      <button onclick="clEdR()" style="background:none;border:none;font-size:20px;cursor:pointer;color:var(--mid);line-height:1;padding:4px">✕</button>
+    </div>
+    <div style="padding:16px 20px 20px">
+      <input type="hidden" id="edr-id">
+      <input type="hidden" id="edr-source">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px">
+        <div class="fld" style="margin:0">
+          <label>วันที่รับเข้า</label>
+          <input class="ai" id="edr-date" type="date" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>เลขเอกสาร</label>
+          <input class="ai" id="edr-docno" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>จำนวน</label>
+          <input class="ai" id="edr-qty" type="number" step="0.01" min="0" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>ราคา/หน่วย (฿)</label>
+          <input class="ai" id="edr-price" type="number" step="0.01" min="0" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>Lot No.</label>
+          <input class="ai" id="edr-lot" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>Supplier</label>
+          <input class="ai" id="edr-sup" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>วันผลิต</label>
+          <input class="ai" id="edr-mfg" type="date" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>วันหมดอายุ</label>
+          <input class="ai" id="edr-exp" type="date" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>งาน/โปรเจค</label>
+          <input class="ai" id="edr-proj" style="width:100%">
+        </div>
+        <div class="fld" style="margin:0">
+          <label>หมายเหตุ</label>
+          <input class="ai" id="edr-note" style="width:100%">
+        </div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button onclick="clEdR()" class="cab">ยกเลิก</button>
+        <button onclick="saveEditR()" class="cfb">💾 บันทึกการแก้ไข</button>
       </div>
     </div>
   </div>
