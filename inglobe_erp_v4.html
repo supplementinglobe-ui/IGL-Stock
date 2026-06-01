@@ -2830,10 +2830,52 @@ function renQCHis(){
       '</div>'+
       '<div style="display:flex;gap:6px;margin-top:8px">'+
       '<button onclick="printQCStkr(\''+r.id+'\')" style="flex:1;background:'+(pass?'#01428D':'#7B241C')+';color:#fff;border:none;border-radius:10px;padding:8px;font-size:12px;font-weight:700;cursor:pointer;font-family:Sarabun,sans-serif">ðŸ–¨ï¸ à¸žà¸´à¸¡à¸žà¹Œà¸ªà¸•à¸´à¹Šà¸à¹€à¸à¸­à¸£à¹Œ'+(pass?'':' (à¹„à¸¡à¹ˆà¸œà¹ˆà¸²à¸™)')+'</button>'+
-      '<button onclick="delQCHisItem(\''+r.id+'\')" style="background:#F5F5F5;color:#C0392B;border:1.5px solid #FADBD8;border-radius:10px;padding:8px 12px;font-size:13px;cursor:pointer;font-family:Sarabun,sans-serif">ðŸ—‘ï¸</button>'+
+      '<button onclick="editQCR(\''+r.id+'\')" style="background:#41AFFF;color:#fff;border:none;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:700;cursor:pointer;font-family:Sarabun,sans-serif">&#x270F;&#xFE0F;</button><button onclick="delQCHisItem(\''+r.id+'\')" style="background:#F5F5F5;color:#C0392B;border:1.5px solid #FADBD8;border-radius:10px;padding:8px 12px;font-size:13px;cursor:pointer;font-family:Sarabun,sans-serif">ðŸ—‘ï¸</button>'+
       '</div>'+
       '</div>';
   }).join('');
+}
+function clEdR(){document.getElementById('edrov').classList.remove('show');}
+function saveEditR(){
+  var id=document.getElementById('edr-id').value;
+  var idx=state.records.findIndex(function(x){return x.id===id;});
+  if(idx<0)return;
+  var r=state.records[idx];
+  var qty=parseFloat(document.getElementById('edr-qty').value)||r.qty;
+  var price=parseFloat(document.getElementById('edr-price').value)||r.price;
+  r.date=document.getElementById('edr-date').value||r.date;
+  r.qty=qty;r.price=price;r.total=Math.round(qty*price*100)/100;
+  r.lot=document.getElementById('edr-lot').value||r.lot;
+  r.mfgDate=document.getElementById('edr-mfg').value;
+  r.expDate=document.getElementById('edr-exp').value;
+  r.docNo=document.getElementById('edr-docno').value||r.docNo;
+  r.supplier=document.getElementById('edr-sup').value;
+  r.project=document.getElementById('edr-proj').value;
+  r.note=document.getElementById('edr-note').value;
+  if(r.type==='IN'){
+    var layer=state.layers.find(function(l){return l.recordId===id;});
+    if(layer){layer.date=r.date;layer.lot=r.lot;layer.unitCost=r.price;layer.mfgDate=r.mfgDate;layer.expDate=r.expDate;}
+  }
+  saveSt();renQCHis();clEdR();
+  showT('✅ แก้ไขเรียบร้อย','ok');
+}
+function editQCR(id){
+  var r=state.records.find(function(x){return x.id===id;});if(!r)return;
+  var it=gI(r.itemId)||{};
+  document.getElementById('edr-id').value=id;
+  document.getElementById('edr-sub').textContent=(it.name||'-')+' · '+(r.status||'QC')+' · '+(r.qcDate||r.date||'');
+  document.getElementById('edr-date').value=r.date||'';
+  document.getElementById('edr-qty').value=r.qty||'';
+  document.getElementById('edr-price').value=r.price||'';
+  document.getElementById('edr-lot').value=r.lot||'';
+  document.getElementById('edr-mfg').value=r.mfgDate||'';
+  document.getElementById('edr-exp').value=r.expDate||'';
+  document.getElementById('edr-docno').value=r.docNo||'';
+  document.getElementById('edr-sup').value=r.supplier||'';
+  document.getElementById('edr-proj').value=r.project||'';
+  document.getElementById('edr-note').value=r.note||'';
+  document.getElementById('edr-dept-row').style.display='none';
+  document.getElementById('edrov').classList.add('show');
 }
 function delQCHisItem(id){
   showC('à¸¥à¸šà¸›à¸£à¸°à¸§à¸±à¸•à¸´ QC','à¸•à¹‰à¸­à¸‡à¸à¸²à¸£à¸¥à¸šà¸£à¸²à¸¢à¸à¸²à¸£à¸™à¸µà¹‰à¸­à¸­à¸à¸ˆà¸²à¸à¸›à¸£à¸°à¸§à¸±à¸•à¸´?',function(){
@@ -2975,7 +3017,7 @@ function renH(){
     return '<div class="li"><div class="ir">'+
       '<div class="inm" onclick="showRD(\''+r.id+'\')">'+(it.name||'-')+'</div>'+
       '<span class="bg '+(r.type==='IN'?'ib':'ob2')+'">'+r.type+'</span>'+
-      '<button class="dbi" style="background:rgba(65,175,255,.15);color:var(--sky);margin-right:4px" onclick="editR(\''+r.id+'\')")">&#x270F;&#xFE0F;</button><button class="dbi" onclick="delR(\''+r.id+'\')">ðŸ—‘ï¸</button></div>'+
+      '<button class="dbi" onclick="delR(\''+r.id+'\')">ðŸ—‘ï¸</button></div>'+
       '<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:5px" onclick="showRD(\''+r.id+'\')">'+'<span class="tg">'+(it.code||'-')+'</span>'+tags+'</div>'+
       '<div class="ifo" onclick="showRD(\''+r.id+'\')">'+'<div>'+fq(r.qty)+' '+(it.unit||'kg')+' Â· à¸¿'+fmt(r.total)+'</div><div>'+r.date+'</div></div></div>';
   }).join('');
@@ -3025,58 +3067,6 @@ function mkC(l,v){return '<div><div style="font-size:10.5px;color:var(--mid);mar
 
 function clDet(){document.getElementById('dov').classList.remove('show');}
 
-/* EDIT RECORD */
-function clEdR(){document.getElementById('edrov').classList.remove('show');}
-function editR(id){
-  var r=state.records.find(function(x){return x.id===id;});if(!r)return;
-  var it=gI(r.itemId)||{};
-  document.getElementById('edr-id').value=id;
-  document.getElementById('edr-sub').textContent=(it.name||'-')+' · '+r.type+' · '+r.date;
-  document.getElementById('edr-date').value=r.date||'';
-  document.getElementById('edr-qty').value=r.qty||'';
-  document.getElementById('edr-price').value=r.price||'';
-  document.getElementById('edr-lot').value=r.lot||'';
-  document.getElementById('edr-mfg').value=r.mfgDate||'';
-  document.getElementById('edr-exp').value=r.expDate||'';
-  document.getElementById('edr-docno').value=r.docNo||'';
-  document.getElementById('edr-sup').value=r.supplier||'';
-  document.getElementById('edr-proj').value=r.project||'';
-  document.getElementById('edr-note').value=r.note||'';
-  var deptRow=document.getElementById('edr-dept-row');
-  if(r.type==='OUT'){
-    deptRow.style.display='block';
-    document.getElementById('edr-dept').value=r.dept||'';
-  } else {
-    deptRow.style.display='none';
-  }
-  document.getElementById('edrov').classList.add('show');
-}
-function saveEditR(){
-  var id=document.getElementById('edr-id').value;
-  var idx=state.records.findIndex(function(x){return x.id===id;});
-  if(idx<0)return;
-  var r=state.records[idx];
-  var qty=parseFloat(document.getElementById('edr-qty').value)||r.qty;
-  var price=parseFloat(document.getElementById('edr-price').value)||r.price;
-  r.date=document.getElementById('edr-date').value||r.date;
-  r.qty=qty;
-  r.price=price;
-  r.total=Math.round(qty*price*100)/100;
-  r.lot=document.getElementById('edr-lot').value||r.lot;
-  r.mfgDate=document.getElementById('edr-mfg').value;
-  r.expDate=document.getElementById('edr-exp').value;
-  r.docNo=document.getElementById('edr-docno').value||r.docNo;
-  r.supplier=document.getElementById('edr-sup').value;
-  r.project=document.getElementById('edr-proj').value;
-  r.note=document.getElementById('edr-note').value;
-  if(r.type==='OUT') r.dept=document.getElementById('edr-dept').value||r.dept;
-  if(r.type==='IN'){
-    var layer=state.layers.find(function(l){return l.recordId===id;});
-    if(layer){layer.date=r.date;layer.lot=r.lot;layer.unitCost=r.price;layer.mfgDate=r.mfgDate;layer.expDate=r.expDate;}
-  }
-  saveSt();renH();clEdR();
-  showT('✅ แก้ไขเรียบร้อย','ok');
-}
 
 /* STOCK */
 var cFs=['all'],ssv='';
