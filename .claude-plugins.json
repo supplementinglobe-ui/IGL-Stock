@@ -1,0 +1,146 @@
+{
+  "version": 2,
+  "plugins": {
+    "github@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\github\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:08.201Z",
+        "lastUpdated": "2026-06-01T07:20:08.201Z"
+      }
+    ],
+    "context7@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\context7\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:22.196Z",
+        "lastUpdated": "2026-06-01T07:20:22.196Z"
+      }
+    ],
+    "playwright@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\playwright\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:27.342Z",
+        "lastUpdated": "2026-06-01T07:20:27.342Z"
+      }
+    ],
+    "code-review@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\code-review\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:46.383Z",
+        "lastUpdated": "2026-06-01T07:20:46.383Z"
+      }
+    ],
+    "feature-dev@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\feature-dev\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:49.596Z",
+        "lastUpdated": "2026-06-01T07:20:49.596Z"
+      }
+    ],
+    "firebase@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\firebase\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:55.986Z",
+        "lastUpdated": "2026-06-01T07:20:55.986Z"
+      }
+    ],
+    "figma@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\figma\\2.2.12",
+        "version": "2.2.12",
+        "installedAt": "2026-06-01T07:21:03.577Z",
+        "lastUpdated": "2026-06-01T07:21:03.577Z",
+        "gitCommitSha": "a742f0a700a7772ff5ed85f7c9fc1dad5afa9fcc"
+      }
+    ],
+    "commit-commands@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\commit-commands\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:20:43.298Z",
+        "lastUpdated": "2026-06-01T07:20:43.298Z"
+      }
+    ],
+    "code-simplifier@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\code-simplifier\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-01T07:34:07.178Z",
+        "lastUpdated": "2026-06-01T07:34:07.178Z"
+      }
+    ],
+    "convex@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\convex\\1.0.2",
+        "version": "1.0.2",
+        "installedAt": "2026-06-01T07:36:34.880Z",
+        "lastUpdated": "2026-06-01T07:36:34.880Z",
+        "gitCommitSha": "ece93250d560f0ce32a24223dea92b33050b2a66"
+      }
+    ],
+    "cloudflare@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\cloudflare\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-01T07:33:06.017Z",
+        "lastUpdated": "2026-06-01T07:33:06.017Z",
+        "gitCommitSha": "60147cbb773649eadca89cee92b4e0caf02234b4"
+      }
+    ],
+    "expo@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\expo\\1.0.0",
+        "version": "1.0.0",
+        "installedAt": "2026-06-01T07:43:52.728Z",
+        "lastUpdated": "2026-06-01T07:43:52.728Z",
+        "gitCommitSha": "fdd3df12151a208853fe540ffea9a67773446377"
+      }
+    ],
+    "frontend-design@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\frontend-design\\unknown",
+        "version": "unknown",
+        "installedAt": "2026-06-01T07:46:05.079Z",
+        "lastUpdated": "2026-06-01T07:46:05.079Z"
+      }
+    ],
+    "apollo-skills@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\apollo-skills\\1.2.3",
+        "version": "1.2.3",
+        "installedAt": "2026-06-01T07:25:24.726Z",
+        "lastUpdated": "2026-06-01T07:25:24.726Z",
+        "gitCommitSha": "e1d07720e9bcfbf867fa2907192c94ec2ed421e1"
+      }
+    ],
+    "auth0@claude-plugins-official": [
+      {
+        "scope": "user",
+        "installPath": "C:\\Users\\PoomSRK\\.claude\\plugins\\cache\\claude-plugins-official\\auth0\\1.1.0",
+        "version": "1.1.0",
+        "installedAt": "2026-06-01T07:26:21.103Z",
+        "lastUpdated": "2026-06-01T07:26:21.103Z",
+        "gitCommitSha": "c38453f6a99bbfeaf73b5be81db987ec6af982da"
+      }
+    ]
+  }
+}
