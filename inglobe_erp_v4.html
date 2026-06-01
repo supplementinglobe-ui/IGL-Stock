@@ -1618,6 +1618,70 @@ button.prd-btn {
   <div class="dpn" id="dpn"><div class="dh"></div><div id="dcnt"></div></div>
 </div>
 
+<!-- Edit Record Modal -->
+<div class="dov" id="edrov" onclick="if(event.target===this)clEdR()">
+  <div class="dpn" id="edrpn" style="max-height:92vh;overflow-y:auto">
+    <div class="dh"></div>
+    <div class="dhdr" style="background:#fff;padding:13px 16px;border-bottom:1px solid var(--bdr);position:sticky;top:0;z-index:2">
+      <div><div class="dtl">✏️ แก้ไขรายการ</div><div class="dsu" id="edr-sub"></div></div>
+      <button class="dcl" onclick="clEdR()">✕</button>
+    </div>
+    <div class="dbd" style="padding:14px 16px">
+      <input type="hidden" id="edr-id">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">วันที่</div>
+          <input type="date" id="edr-date" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">จำนวน</div>
+          <input type="number" id="edr-qty" min="0" step="any" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">ราคา/หน่วย (฿)</div>
+          <input type="number" id="edr-price" min="0" step="any" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">Lot No.</div>
+          <input type="text" id="edr-lot" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">วันผลิต</div>
+          <input type="date" id="edr-mfg" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">วันหมดอายุ</div>
+          <input type="date" id="edr-exp" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">เลขที่เอกสาร</div>
+          <input type="text" id="edr-docno" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+        <div>
+          <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">Supplier</div>
+          <input type="text" id="edr-sup" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+        </div>
+      </div>
+      <div style="margin-bottom:10px">
+        <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">Project / Batch</div>
+        <input type="text" id="edr-proj" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+      </div>
+      <div id="edr-dept-row" style="margin-bottom:10px;display:none">
+        <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">แผนก</div>
+        <input type="text" id="edr-dept" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px">
+      </div>
+      <div style="margin-bottom:16px">
+        <div style="font-size:11px;font-weight:700;color:var(--mid);margin-bottom:4px;text-transform:uppercase">หมายเหตุ</div>
+        <textarea id="edr-note" rows="2" style="width:100%;padding:8px 10px;border:1.5px solid var(--bdr);border-radius:9px;font-family:Sarabun,sans-serif;font-size:14px;resize:none"></textarea>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button onclick="clEdR()" style="flex:1;padding:12px;background:var(--bg);color:var(--dk);border:none;border-radius:11px;font-family:Sarabun,sans-serif;font-size:15px;font-weight:700;cursor:pointer">ยกเลิก</button>
+        <button onclick="saveEditR()" style="flex:2;padding:12px;background:var(--navy);color:#fff;border:none;border-radius:11px;font-family:Sarabun,sans-serif;font-size:15px;font-weight:700;cursor:pointer">💾 บันทึกการแก้ไข</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <div id="cdlg"><div class="cdb"><div id="cdt"></div><div id="cdm"></div><div class="cdbs"><button class="cdn" onclick="cAct(false)">à¸¢à¸à¹€à¸¥à¸´à¸</button><button id="cdy" onclick="cAct(true)">à¸¢à¸·à¸™à¸¢à¸±à¸™</button></div></div></div>
 
 <div class="lov" id="lov"><div class="spn"></div><div class="lxt" id="ltxt">à¸à¸³à¸¥à¸±à¸‡à¸šà¸±à¸™à¸—à¸¶à¸...</div></div>
@@ -2911,7 +2975,7 @@ function renH(){
     return '<div class="li"><div class="ir">'+
       '<div class="inm" onclick="showRD(\''+r.id+'\')">'+(it.name||'-')+'</div>'+
       '<span class="bg '+(r.type==='IN'?'ib':'ob2')+'">'+r.type+'</span>'+
-      '<button class="dbi" onclick="delR(\''+r.id+'\')">ðŸ—‘ï¸</button></div>'+
+      '<button class="dbi" style="background:rgba(65,175,255,.15);color:var(--sky);margin-right:4px" onclick="editR(\''+r.id+'\')")">&#x270F;&#xFE0F;</button><button class="dbi" onclick="delR(\''+r.id+'\')">ðŸ—‘ï¸</button></div>'+
       '<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:5px" onclick="showRD(\''+r.id+'\')">'+'<span class="tg">'+(it.code||'-')+'</span>'+tags+'</div>'+
       '<div class="ifo" onclick="showRD(\''+r.id+'\')">'+'<div>'+fq(r.qty)+' '+(it.unit||'kg')+' Â· à¸¿'+fmt(r.total)+'</div><div>'+r.date+'</div></div></div>';
   }).join('');
@@ -2958,7 +3022,61 @@ function showRD(id){
   document.getElementById('dov').classList.add('show');
 }
 function mkC(l,v){return '<div><div style="font-size:10.5px;color:var(--mid);margin-bottom:2px;font-weight:700;text-transform:uppercase;letter-spacing:.3px">'+l+'</div><div style="font-size:13px;font-weight:700">'+v+'</div></div>';}
+
 function clDet(){document.getElementById('dov').classList.remove('show');}
+
+/* EDIT RECORD */
+function clEdR(){document.getElementById('edrov').classList.remove('show');}
+function editR(id){
+  var r=state.records.find(function(x){return x.id===id;});if(!r)return;
+  var it=gI(r.itemId)||{};
+  document.getElementById('edr-id').value=id;
+  document.getElementById('edr-sub').textContent=(it.name||'-')+' · '+r.type+' · '+r.date;
+  document.getElementById('edr-date').value=r.date||'';
+  document.getElementById('edr-qty').value=r.qty||'';
+  document.getElementById('edr-price').value=r.price||'';
+  document.getElementById('edr-lot').value=r.lot||'';
+  document.getElementById('edr-mfg').value=r.mfgDate||'';
+  document.getElementById('edr-exp').value=r.expDate||'';
+  document.getElementById('edr-docno').value=r.docNo||'';
+  document.getElementById('edr-sup').value=r.supplier||'';
+  document.getElementById('edr-proj').value=r.project||'';
+  document.getElementById('edr-note').value=r.note||'';
+  var deptRow=document.getElementById('edr-dept-row');
+  if(r.type==='OUT'){
+    deptRow.style.display='block';
+    document.getElementById('edr-dept').value=r.dept||'';
+  } else {
+    deptRow.style.display='none';
+  }
+  document.getElementById('edrov').classList.add('show');
+}
+function saveEditR(){
+  var id=document.getElementById('edr-id').value;
+  var idx=state.records.findIndex(function(x){return x.id===id;});
+  if(idx<0)return;
+  var r=state.records[idx];
+  var qty=parseFloat(document.getElementById('edr-qty').value)||r.qty;
+  var price=parseFloat(document.getElementById('edr-price').value)||r.price;
+  r.date=document.getElementById('edr-date').value||r.date;
+  r.qty=qty;
+  r.price=price;
+  r.total=Math.round(qty*price*100)/100;
+  r.lot=document.getElementById('edr-lot').value||r.lot;
+  r.mfgDate=document.getElementById('edr-mfg').value;
+  r.expDate=document.getElementById('edr-exp').value;
+  r.docNo=document.getElementById('edr-docno').value||r.docNo;
+  r.supplier=document.getElementById('edr-sup').value;
+  r.project=document.getElementById('edr-proj').value;
+  r.note=document.getElementById('edr-note').value;
+  if(r.type==='OUT') r.dept=document.getElementById('edr-dept').value||r.dept;
+  if(r.type==='IN'){
+    var layer=state.layers.find(function(l){return l.recordId===id;});
+    if(layer){layer.date=r.date;layer.lot=r.lot;layer.unitCost=r.price;layer.mfgDate=r.mfgDate;layer.expDate=r.expDate;}
+  }
+  saveSt();renH();clEdR();
+  showT('✅ แก้ไขเรียบร้อย','ok');
+}
 
 /* STOCK */
 var cFs=['all'],ssv='';
