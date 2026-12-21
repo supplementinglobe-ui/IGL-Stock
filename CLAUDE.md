@@ -17,7 +17,7 @@
    ```
 
 ### Production URL:
-- **https://inglobe-erp-2026.vercel.app**
+- **https://igl-stock.vercel.app**
 
 ---
 
