@@ -4857,8 +4857,16 @@ function closeQrModal(){
         setTimeout(function(){selStkCdd(rmId);showT('QR: '+it.name,'ok');},200);
       }
     };
-    var _qrWait=setInterval(function(){if(state&&state.items&&state.items.length){clearInterval(_qrWait);_qrNav();}},100);
-    setTimeout(function(){clearInterval(_qrWait);},5000);
+    /* Wait for login, then for the scanned item to exist locally or the first cloud pull to finish.
+       Navigating earlier looks the item up in seed data and loses the scan. */
+    var _qrSince=0;
+    var _qrWait=setInterval(function(){
+      if(!cu){_qrSince=0;return;}
+      if(!_qrSince)_qrSince=Date.now();
+      var found=qcId?(state.qcPending||[]).some(function(r){return r.id===qcId;}):(!rmId||!!gI(rmId).id);
+      if(!found&&!_cloudReady&&Date.now()-_qrSince<30000)return;
+      clearInterval(_qrWait);_qrNav();
+    },150);
   }catch(e){}
 })();
 
